@@ -1,0 +1,1493 @@
+[
+ {
+  "id": "web:plans-new",
+  "url": "https://www.tricare.mil/Plans/New",
+  "sentences": 96,
+  "chars": 4984,
+  "linkRatio": 0.28
+ },
+ {
+  "id": "web:plans-healthplans",
+  "url": "https://www.tricare.mil/Plans/HealthPlans",
+  "sentences": 22,
+  "chars": 780,
+  "linkRatio": 0.43
+ },
+ {
+  "id": "web:plans-dentalplans",
+  "url": "https://www.tricare.mil/Plans/DentalPlans",
+  "sentences": 4,
+  "chars": 2209,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:plans-specialprograms",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms",
+  "sentences": 20,
+  "chars": 936,
+  "linkRatio": 0.51
+ },
+ {
+  "id": "web:plans-healthplans-tfl",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TFL",
+  "sentences": 60,
+  "chars": 5203,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:plans-healthplans-prime",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/Prime",
+  "sentences": 46,
+  "chars": 3105,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:plans-healthplans-tpr",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TPR",
+  "sentences": 45,
+  "chars": 3187,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:plans-healthplans-tpo",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TPO",
+  "sentences": 29,
+  "chars": 2168,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:plans-healthplans-tpro",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TPRO",
+  "sentences": 44,
+  "chars": 2935,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:plans-healthplans-ts",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TS",
+  "sentences": 25,
+  "chars": 1898,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:plans-healthplans-tso",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TSO",
+  "sentences": 24,
+  "chars": 1606,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:plans-healthplans-trs",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TRS",
+  "sentences": 36,
+  "chars": 2466,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:plans-healthplans-trr",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TRR",
+  "sentences": 28,
+  "chars": 1898,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:plans-healthplans-tya",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TYA",
+  "sentences": 31,
+  "chars": 4095,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:plans-healthplans-usfhp",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/USFHP",
+  "sentences": 88,
+  "chars": 8073,
+  "linkRatio": 0.16
+ },
+ {
+  "id": "web:plans-healthplans-tfl-tfl_o",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TFL/TFL_O",
+  "sentences": 14,
+  "chars": 943,
+  "linkRatio": 0.07
+ },
+ {
+  "id": "web:plans-healthplans-tfl-tfl_va",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TFL/TFL_VA",
+  "sentences": 9,
+  "chars": 987,
+  "linkRatio": 0
+ },
+ {
+  "id": "web:plans-healthplans-tfl-tfl_ohi",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TFL/TFL_OHI",
+  "sentences": 12,
+  "chars": 885,
+  "linkRatio": 0.11
+ },
+ {
+  "id": "web:plans-healthplans-prime-travelreimb",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/Prime/TravelReimb",
+  "sentences": 49,
+  "chars": 5001,
+  "linkRatio": 0.04
+ },
+ {
+  "id": "web:plans-healthplans-ts-usingts",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TS/UsingTS",
+  "sentences": 13,
+  "chars": 888,
+  "linkRatio": 0.15
+ },
+ {
+  "id": "web:plans-healthplans-trs-usingtrs",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TRS/UsingTRS",
+  "sentences": 14,
+  "chars": 800,
+  "linkRatio": 0.16
+ },
+ {
+  "id": "web:plans-healthplans-tricare-prime-demo",
+  "url": "https://www.tricare.mil/Plans/HealthPlans/TRICARE-Prime-Demo",
+  "sentences": 46,
+  "chars": 3777,
+  "linkRatio": 0.19
+ },
+ {
+  "id": "web:plans-enroll",
+  "url": "https://www.tricare.mil/Plans/Enroll",
+  "sentences": 18,
+  "chars": 1090,
+  "linkRatio": 0.32
+ },
+ {
+  "id": "web:plans-enroll-prime",
+  "url": "https://www.tricare.mil/Plans/Enroll/Prime",
+  "sentences": 25,
+  "chars": 2391,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:plans-enroll-tpr",
+  "url": "https://www.tricare.mil/Plans/Enroll/TPR",
+  "sentences": 22,
+  "chars": 1991,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:plans-enroll-tpo",
+  "url": "https://www.tricare.mil/Plans/Enroll/TPO",
+  "sentences": 13,
+  "chars": 1167,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:plans-enroll-tpro",
+  "url": "https://www.tricare.mil/Plans/Enroll/TPRO",
+  "sentences": 13,
+  "chars": 1067,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:plans-enroll-select",
+  "url": "https://www.tricare.mil/Plans/Enroll/Select",
+  "sentences": 13,
+  "chars": 984,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:plans-enroll-sos",
+  "url": "https://www.tricare.mil/Plans/Enroll/SOS",
+  "sentences": 13,
+  "chars": 949,
+  "linkRatio": 0.11
+ },
+ {
+  "id": "web:plans-enroll-trs",
+  "url": "https://www.tricare.mil/Plans/Enroll/TRS",
+  "sentences": 36,
+  "chars": 2030,
+  "linkRatio": 0.04
+ },
+ {
+  "id": "web:plans-enroll-trr",
+  "url": "https://www.tricare.mil/Plans/Enroll/TRR",
+  "sentences": 24,
+  "chars": 1840,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:plans-enroll-tya",
+  "url": "https://www.tricare.mil/Plans/Enroll/TYA",
+  "sentences": 12,
+  "chars": 2087,
+  "linkRatio": 0.09
+ },
+ {
+  "id": "web:plans-specialprograms-chcbp",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms/CHCBP",
+  "sentences": 10,
+  "chars": 678,
+  "linkRatio": 0.07
+ },
+ {
+  "id": "web:plans-enroll-openseason",
+  "url": "https://www.tricare.mil/Plans/Enroll/OpenSeason",
+  "sentences": 28,
+  "chars": 2167,
+  "linkRatio": 0.09
+ },
+ {
+  "id": "web:plans-enroll-prime-enrollmentfees",
+  "url": "https://www.tricare.mil/Plans/Enroll/Prime/EnrollmentFees",
+  "sentences": 22,
+  "chars": 1555,
+  "linkRatio": 0.04
+ },
+ {
+  "id": "web:plans-enroll-prime-whencoveragebegins",
+  "url": "https://www.tricare.mil/Plans/Enroll/Prime/WhenCoverageBegins",
+  "sentences": 4,
+  "chars": 383,
+  "linkRatio": 0.03
+ },
+ {
+  "id": "web:plans-enroll-tpr-whencoveragebegins",
+  "url": "https://www.tricare.mil/Plans/Enroll/TPR/WhenCoverageBegins",
+  "sentences": 3,
+  "chars": 287,
+  "linkRatio": 0.04
+ },
+ {
+  "id": "web:plans-enroll-trs-premiums",
+  "url": "https://www.tricare.mil/Plans/Enroll/TRS/Premiums",
+  "sentences": 19,
+  "chars": 1109,
+  "linkRatio": 0.06
+ },
+ {
+  "id": "web:plans-enroll-trs-whencoveragebegins",
+  "url": "https://www.tricare.mil/Plans/Enroll/TRS/WhenCoverageBegins",
+  "sentences": 17,
+  "chars": 2132,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:plans-enroll-trr-premiums",
+  "url": "https://www.tricare.mil/Plans/Enroll/TRR/Premiums",
+  "sentences": 15,
+  "chars": 811,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:plans-enroll-trr-whencoveragebegins",
+  "url": "https://www.tricare.mil/Plans/Enroll/TRR/WhenCoverageBegins",
+  "sentences": 15,
+  "chars": 1345,
+  "linkRatio": 0.04
+ },
+ {
+  "id": "web:plans-enroll-tya-premiums",
+  "url": "https://www.tricare.mil/Plans/Enroll/TYA/Premiums",
+  "sentences": 12,
+  "chars": 438,
+  "linkRatio": 0.06
+ },
+ {
+  "id": "web:plans-enroll-tya-whencoveragebegins",
+  "url": "https://www.tricare.mil/Plans/Enroll/TYA/WhenCoverageBegins",
+  "sentences": 11,
+  "chars": 1000,
+  "linkRatio": 0.01
+ },
+ {
+  "id": "web:plans-enroll-tya-changeoptions",
+  "url": "https://www.tricare.mil/Plans/Enroll/TYA/ChangeOptions",
+  "sentences": 16,
+  "chars": 1941,
+  "linkRatio": 0.03
+ },
+ {
+  "id": "web:plans-eligibility",
+  "url": "https://www.tricare.mil/Plans/Eligibility",
+  "sentences": 18,
+  "chars": 843,
+  "linkRatio": 0.44
+ },
+ {
+  "id": "web:plans-eligibility-deers",
+  "url": "https://www.tricare.mil/Plans/Eligibility/DEERS",
+  "sentences": 38,
+  "chars": 2702,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:plans-eligibility-idcards",
+  "url": "https://www.tricare.mil/Plans/Eligibility/IDCards",
+  "sentences": 10,
+  "chars": 1270,
+  "linkRatio": 0.04
+ },
+ {
+  "id": "web:plans-eligibility-adsmandfamilies",
+  "url": "https://www.tricare.mil/Plans/Eligibility/ADSMandFamilies",
+  "sentences": 15,
+  "chars": 990,
+  "linkRatio": 0.24
+ },
+ {
+  "id": "web:plans-eligibility-ngrmandfamilies",
+  "url": "https://www.tricare.mil/Plans/Eligibility/NGRMandFamilies",
+  "sentences": 16,
+  "chars": 858,
+  "linkRatio": 0.32
+ },
+ {
+  "id": "web:plans-eligibility-rsmandfamilies",
+  "url": "https://www.tricare.mil/Plans/Eligibility/RSMandFamilies",
+  "sentences": 32,
+  "chars": 2130,
+  "linkRatio": 0.15
+ },
+ {
+  "id": "web:plans-eligibility-ngrrandfamilies",
+  "url": "https://www.tricare.mil/Plans/Eligibility/NGRRandFamilies",
+  "sentences": 17,
+  "chars": 1145,
+  "linkRatio": 0.21
+ },
+ {
+  "id": "web:plans-eligibility-medicareeligible",
+  "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible",
+  "sentences": 35,
+  "chars": 3186,
+  "linkRatio": 0.13
+ },
+ {
+  "id": "web:plans-eligibility-survivors",
+  "url": "https://www.tricare.mil/Plans/Eligibility/Survivors",
+  "sentences": 24,
+  "chars": 1391,
+  "linkRatio": 0.18
+ },
+ {
+  "id": "web:plans-eligibility-children",
+  "url": "https://www.tricare.mil/Plans/Eligibility/Children",
+  "sentences": 31,
+  "chars": 3129,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:plans-eligibility-formerspouses",
+  "url": "https://www.tricare.mil/Plans/Eligibility/FormerSpouses",
+  "sentences": 38,
+  "chars": 3320,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:plans-eligibility-mohandfamilies",
+  "url": "https://www.tricare.mil/Plans/Eligibility/MOHandFamilies",
+  "sentences": 5,
+  "chars": 499,
+  "linkRatio": 0.2
+ },
+ {
+  "id": "web:plans-eligibility-depparentsparentsinlaw",
+  "url": "https://www.tricare.mil/Plans/Eligibility/DepParentsParentsInLaw",
+  "sentences": 8,
+  "chars": 822,
+  "linkRatio": 0.13
+ },
+ {
+  "id": "web:plans-eligibility-ffmandfamilies",
+  "url": "https://www.tricare.mil/Plans/Eligibility/FFMandFamilies",
+  "sentences": 47,
+  "chars": 2860,
+  "linkRatio": 0.13
+ },
+ {
+  "id": "web:plans-eligibility-other",
+  "url": "https://www.tricare.mil/Plans/Eligibility/Other",
+  "sentences": 12,
+  "chars": 1549,
+  "linkRatio": 0.06
+ },
+ {
+  "id": "web:plans-eligibility-losseligibility",
+  "url": "https://www.tricare.mil/Plans/Eligibility/LossEligibility",
+  "sentences": 27,
+  "chars": 3462,
+  "linkRatio": 0.07
+ },
+ {
+  "id": "web:plans-eligibility-idcards-showingyourid",
+  "url": "https://www.tricare.mil/Plans/Eligibility/IDCards/ShowingYourID",
+  "sentences": 15,
+  "chars": 2242,
+  "linkRatio": 0.01
+ },
+ {
+  "id": "web:plans-eligibility-ngrmandfamilies-activated",
+  "url": "https://www.tricare.mil/Plans/Eligibility/NGRMandFamilies/Activated",
+  "sentences": 25,
+  "chars": 1524,
+  "linkRatio": 0.27
+ },
+ {
+  "id": "web:plans-eligibility-ngrmandfamilies-deactivated",
+  "url": "https://www.tricare.mil/Plans/Eligibility/NGRMandFamilies/Deactivated",
+  "sentences": 25,
+  "chars": 2400,
+  "linkRatio": 0.11
+ },
+ {
+  "id": "web:plans-eligibility-ngrmandfamilies-inactive",
+  "url": "https://www.tricare.mil/Plans/Eligibility/NGRMandFamilies/Inactive",
+  "sentences": 10,
+  "chars": 629,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:plans-eligibility-survivors-surv_adsm",
+  "url": "https://www.tricare.mil/Plans/Eligibility/Survivors/Surv_ADSM",
+  "sentences": 29,
+  "chars": 2108,
+  "linkRatio": 0.18
+ },
+ {
+  "id": "web:plans-eligibility-survivors-surv_rsm",
+  "url": "https://www.tricare.mil/Plans/Eligibility/Survivors/Surv_RSM",
+  "sentences": 8,
+  "chars": 549,
+  "linkRatio": 0.18
+ },
+ {
+  "id": "web:plans-eligibility-survivors-surv_nangr",
+  "url": "https://www.tricare.mil/Plans/Eligibility/Survivors/Surv_NANGR",
+  "sentences": 6,
+  "chars": 1075,
+  "linkRatio": 0.34
+ },
+ {
+  "id": "web:plans-eligibility-ngrmandfamilies-lodcare",
+  "url": "https://www.tricare.mil/Plans/Eligibility/NGRMandFamilies/LODCare",
+  "sentences": 14,
+  "chars": 717,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:plans-eligibility-ngrmandfamilies-activated-preactbenefits",
+  "url": "https://www.tricare.mil/Plans/Eligibility/NGRMandFamilies/Activated/PreActBenefits",
+  "sentences": 44,
+  "chars": 3122,
+  "linkRatio": 0.09
+ },
+ {
+  "id": "web:plans-eligibility-deers-requireddocuments",
+  "url": "https://www.tricare.mil/Plans/Eligibility/DEERS/RequiredDocuments",
+  "sentences": 21,
+  "chars": 2897,
+  "linkRatio": 0.01
+ },
+ {
+  "id": "web:plans-eligibility-medicareeligible-adsm",
+  "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible/ADSM",
+  "sentences": 8,
+  "chars": 1155,
+  "linkRatio": 0
+ },
+ {
+  "id": "web:plans-eligibility-medicareeligible-adfm",
+  "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible/ADFM",
+  "sentences": 13,
+  "chars": 1286,
+  "linkRatio": 0
+ },
+ {
+  "id": "web:plans-eligibility-medicareeligible-retiree_and_family",
+  "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible/Retiree_and_Family",
+  "sentences": 42,
+  "chars": 4343,
+  "linkRatio": 0
+ },
+ {
+  "id": "web:plans-eligibility-medicareeligible-trs",
+  "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible/TRS",
+  "sentences": 5,
+  "chars": 573,
+  "linkRatio": 0.04
+ },
+ {
+  "id": "web:plans-eligibility-medicareeligible-trr",
+  "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible/TRR",
+  "sentences": 4,
+  "chars": 378,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:plans-eligibility-medicareeligible-noparta",
+  "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible/NoPartA",
+  "sentences": 27,
+  "chars": 2474,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:plans-eligibility-survivors-surv_tya",
+  "url": "https://www.tricare.mil/Plans/Eligibility/Survivors/Surv_TYA",
+  "sentences": 15,
+  "chars": 935,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:plans-new-newadsm",
+  "url": "https://www.tricare.mil/Plans/New/NewADSM",
+  "sentences": 18,
+  "chars": 1092,
+  "linkRatio": 0.22
+ },
+ {
+  "id": "web:plans-new-newngrm",
+  "url": "https://www.tricare.mil/Plans/New/NewNGRM",
+  "sentences": 21,
+  "chars": 1343,
+  "linkRatio": 0.24
+ },
+ {
+  "id": "web:plans-new-newfngrm",
+  "url": "https://www.tricare.mil/Plans/New/NewFNGRM",
+  "sentences": 30,
+  "chars": 1445,
+  "linkRatio": 0.25
+ },
+ {
+  "id": "web:plans-ohi",
+  "url": "https://www.tricare.mil/Plans/OHI",
+  "sentences": 34,
+  "chars": 3024,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:plans-ohi-pharmacyohi",
+  "url": "https://www.tricare.mil/Plans/OHI/PharmacyOHI",
+  "sentences": 25,
+  "chars": 1753,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:plans-ohi-philohichecklist",
+  "url": "https://www.tricare.mil/Plans/OHI/PhilOHIChecklist",
+  "sentences": 13,
+  "chars": 810,
+  "linkRatio": 0.07
+ },
+ {
+  "id": "web:plans-ohi-suppinsurance",
+  "url": "https://www.tricare.mil/Plans/OHI/SuppInsurance",
+  "sentences": 27,
+  "chars": 2059,
+  "linkRatio": 0
+ },
+ {
+  "id": "web:plans-specialprograms-plus",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms/Plus",
+  "sentences": 48,
+  "chars": 3420,
+  "linkRatio": 0.15
+ },
+ {
+  "id": "web:plans-specialprograms-tamp",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms/TAMP",
+  "sentences": 34,
+  "chars": 2925,
+  "linkRatio": 0.04
+ },
+ {
+  "id": "web:plans-specialprograms-acd",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms/ACD",
+  "sentences": 87,
+  "chars": 6512,
+  "linkRatio": 0.03
+ },
+ {
+  "id": "web:plans-specialprograms-echo",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms/ECHO",
+  "sentences": 25,
+  "chars": 3582,
+  "linkRatio": 0.09
+ },
+ {
+  "id": "web:plans-specialprograms-provisionalcoverage",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms/ProvisionalCoverage",
+  "sentences": 12,
+  "chars": 1166,
+  "linkRatio": 0.01
+ },
+ {
+  "id": "web:plans-specialprograms-tamp-primeoptions",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms/TAMP/PrimeOptions",
+  "sentences": 14,
+  "chars": 982,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:plans-specialprograms-tamp-selectoptions",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms/TAMP/SelectOptions",
+  "sentences": 14,
+  "chars": 1158,
+  "linkRatio": 0.03
+ },
+ {
+  "id": "web:plans-specialprograms-tamp-dentaloptions",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms/TAMP/DentalOptions",
+  "sentences": 22,
+  "chars": 2003,
+  "linkRatio": 0.01
+ },
+ {
+  "id": "web:plans-specialprograms-acd-qanda",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms/ACD/QandA",
+  "sentences": 84,
+  "chars": 5946,
+  "linkRatio": 0.01
+ },
+ {
+  "id": "web:plans-specialprograms-echo-benefits",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms/ECHO/Benefits",
+  "sentences": 43,
+  "chars": 2637,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:plans-specialprograms-echo-costslimits",
+  "url": "https://www.tricare.mil/Plans/SpecialPrograms/ECHO/CostsLimits",
+  "sentences": 26,
+  "chars": 1775,
+  "linkRatio": 0.03
+ },
+ {
+  "id": "web:costs",
+  "url": "https://www.tricare.mil/Costs",
+  "sentences": 4,
+  "chars": 312,
+  "linkRatio": 0.38
+ },
+ {
+  "id": "web:costs-compare",
+  "url": "https://www.tricare.mil/Costs/Compare",
+  "sentences": 264,
+  "chars": 44602,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:costs-cost-terms",
+  "url": "https://www.tricare.mil/Costs/Cost-Terms",
+  "sentences": 14,
+  "chars": 5758,
+  "linkRatio": 0.04
+ },
+ {
+  "id": "web:costs-dentalcosts",
+  "url": "https://www.tricare.mil/Costs/DentalCosts",
+  "sentences": 13,
+  "chars": 632,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:costs-payfees",
+  "url": "https://www.tricare.mil/Costs/PayFees",
+  "sentences": 25,
+  "chars": 964,
+  "linkRatio": 0.23
+ },
+ {
+  "id": "web:costs-cost-terms-catastrophic-cap",
+  "url": "https://www.tricare.mil/Costs/Cost-Terms/Catastrophic-Cap",
+  "sentences": 31,
+  "chars": 5716,
+  "linkRatio": 0.01
+ },
+ {
+  "id": "web:costs-pos",
+  "url": "https://www.tricare.mil/Costs/POS",
+  "sentences": 21,
+  "chars": 1238,
+  "linkRatio": 0.04
+ },
+ {
+  "id": "web:costs-dentalcosts-tdp",
+  "url": "https://www.tricare.mil/Costs/DentalCosts/TDP",
+  "sentences": 11,
+  "chars": 616,
+  "linkRatio": 0.14
+ },
+ {
+  "id": "web:costs-dentalcosts-tdp-premiums",
+  "url": "https://www.tricare.mil/Costs/DentalCosts/TDP/Premiums",
+  "sentences": 29,
+  "chars": 2577,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:costs-payfees-primefees",
+  "url": "https://www.tricare.mil/Costs/PayFees/PrimeFees",
+  "sentences": 16,
+  "chars": 939,
+  "linkRatio": 0.21
+ },
+ {
+  "id": "web:costs-payfees-selectfees",
+  "url": "https://www.tricare.mil/Costs/PayFees/SelectFees",
+  "sentences": 16,
+  "chars": 941,
+  "linkRatio": 0.21
+ },
+ {
+  "id": "web:costs-payfees-trspremiums",
+  "url": "https://www.tricare.mil/Costs/PayFees/TRSPremiums",
+  "sentences": 14,
+  "chars": 702,
+  "linkRatio": 0.37
+ },
+ {
+  "id": "web:costs-payfees-trrpremiums",
+  "url": "https://www.tricare.mil/Costs/PayFees/TRRPremiums",
+  "sentences": 14,
+  "chars": 700,
+  "linkRatio": 0.37
+ },
+ {
+  "id": "web:costs-payfees-tyapremiums",
+  "url": "https://www.tricare.mil/Costs/PayFees/TYAPremiums",
+  "sentences": 14,
+  "chars": 696,
+  "linkRatio": 0.37
+ },
+ {
+  "id": "web:costs-payfees-medpartbfees",
+  "url": "https://www.tricare.mil/Costs/PayFees/MedPartBFees",
+  "sentences": 10,
+  "chars": 839,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:costs-payfees-tdppremiums",
+  "url": "https://www.tricare.mil/Costs/PayFees/TDPPremiums",
+  "sentences": 16,
+  "chars": 1582,
+  "linkRatio": 0.01
+ },
+ {
+  "id": "web:costs-dentalcosts-tdp-costshares",
+  "url": "https://www.tricare.mil/Costs/DentalCosts/TDP/CostShares",
+  "sentences": 36,
+  "chars": 4240,
+  "linkRatio": 0.06
+ },
+ {
+  "id": "web:costs-dentalcosts-tdp-maximums",
+  "url": "https://www.tricare.mil/Costs/DentalCosts/TDP/Maximums",
+  "sentences": 10,
+  "chars": 948,
+  "linkRatio": 0
+ },
+ {
+  "id": "web:costs-pharmacycosts",
+  "url": "https://www.tricare.mil/Costs/PharmacyCosts",
+  "sentences": 30,
+  "chars": 6357,
+  "linkRatio": 0.02
+ },
+ {
+  "id": "web:costs-allcosts-chcbp",
+  "url": "https://www.tricare.mil/Costs/AllCosts/CHCBP",
+  "sentences": 16,
+  "chars": 2201,
+  "linkRatio": 0.04
+ },
+ {
+  "id": "web:coveredservices-pharmacy",
+  "url": "https://www.tricare.mil/CoveredServices/Pharmacy",
+  "sentences": 12,
+  "chars": 969,
+  "linkRatio": 0.2
+ },
+ {
+  "id": "web:coveredservices-pharmacy-fillprescriptions",
+  "url": "https://www.tricare.mil/CoveredServices/Pharmacy/FillPrescriptions",
+  "sentences": 27,
+  "chars": 1614,
+  "linkRatio": 0.16
+ },
+ {
+  "id": "web:coveredservices-pharmacy-drugs",
+  "url": "https://www.tricare.mil/CoveredServices/Pharmacy/Drugs",
+  "sentences": 133,
+  "chars": 9068,
+  "linkRatio": 0.09
+ },
+ {
+  "id": "web:coveredservices-pharmacy-managescripts",
+  "url": "https://www.tricare.mil/CoveredServices/Pharmacy/ManageScripts",
+  "sentences": 10,
+  "chars": 634,
+  "linkRatio": 0.25
+ },
+ {
+  "id": "web:coveredservices-pharmacy-fillprescriptions-militarypharm",
+  "url": "https://www.tricare.mil/CoveredServices/Pharmacy/FillPrescriptions/MilitaryPharm",
+  "sentences": 45,
+  "chars": 4078,
+  "linkRatio": 0.06
+ },
+ {
+  "id": "web:coveredservices-pharmacy-fillprescriptions-homedelivery",
+  "url": "https://www.tricare.mil/CoveredServices/Pharmacy/FillPrescriptions/HomeDelivery",
+  "sentences": 51,
+  "chars": 4582,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:coveredservices-pharmacy-drugs-otcdrugssupplies",
+  "url": "https://www.tricare.mil/CoveredServices/Pharmacy/Drugs/OTCDrugsSupplies",
+  "sentences": 32,
+  "chars": 1401,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:coveredservices-pharmacy-fillprescriptions-retail",
+  "url": "https://www.tricare.mil/CoveredServices/Pharmacy/FillPrescriptions/Retail",
+  "sentences": 57,
+  "chars": 4201,
+  "linkRatio": 0.09
+ },
+ {
+  "id": "web:lifeevents",
+  "url": "https://www.tricare.mil/LifeEvents",
+  "sentences": 25,
+  "chars": 3176,
+  "linkRatio": 0.25
+ },
+ {
+  "id": "web:lifeevents-retiring",
+  "url": "https://www.tricare.mil/LifeEvents/Retiring",
+  "sentences": 69,
+  "chars": 5735,
+  "linkRatio": 0.14
+ },
+ {
+  "id": "web:lifeevents-separating",
+  "url": "https://www.tricare.mil/LifeEvents/Separating",
+  "sentences": 18,
+  "chars": 2165,
+  "linkRatio": 0.21
+ },
+ {
+  "id": "web:lifeevents-baby",
+  "url": "https://www.tricare.mil/LifeEvents/Baby",
+  "sentences": 12,
+  "chars": 1077,
+  "linkRatio": 0.34
+ },
+ {
+  "id": "web:lifeevents-marriage",
+  "url": "https://www.tricare.mil/LifeEvents/Marriage",
+  "sentences": 50,
+  "chars": 2804,
+  "linkRatio": 0.2
+ },
+ {
+  "id": "web:lifeevents-moving",
+  "url": "https://www.tricare.mil/LifeEvents/Moving",
+  "sentences": 42,
+  "chars": 3275,
+  "linkRatio": 0.13
+ },
+ {
+  "id": "web:lifeevents-divorce",
+  "url": "https://www.tricare.mil/LifeEvents/Divorce",
+  "sentences": 35,
+  "chars": 2644,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:lifeevents-medicare",
+  "url": "https://www.tricare.mil/LifeEvents/Medicare",
+  "sentences": 62,
+  "chars": 8143,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:lifeevents-college",
+  "url": "https://www.tricare.mil/LifeEvents/College",
+  "sentences": 36,
+  "chars": 3118,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:lifeevents-losing-or-gaining-ohi-medicare-medicaid",
+  "url": "https://www.tricare.mil/LifeEvents/Losing-or-Gaining-OHI-Medicare-Medicaid",
+  "sentences": 18,
+  "chars": 1687,
+  "linkRatio": 0.14
+ },
+ {
+  "id": "web:lifeevents-deathinfamily",
+  "url": "https://www.tricare.mil/LifeEvents/DeathinFamily",
+  "sentences": 29,
+  "chars": 2331,
+  "linkRatio": 0.15
+ },
+ {
+  "id": "web:lifeevents-moving-when-deploying",
+  "url": "https://www.tricare.mil/LifeEvents/Moving-When-Deploying",
+  "sentences": 24,
+  "chars": 1731,
+  "linkRatio": 0.26
+ },
+ {
+  "id": "web:lifeevents-injuredonad",
+  "url": "https://www.tricare.mil/LifeEvents/InjuredonAD",
+  "sentences": 12,
+  "chars": 1217,
+  "linkRatio": 0.19
+ },
+ {
+  "id": "web:lifeevents-activating",
+  "url": "https://www.tricare.mil/LifeEvents/Activating",
+  "sentences": 34,
+  "chars": 2072,
+  "linkRatio": 0.23
+ },
+ {
+  "id": "web:lifeevents-deactivating",
+  "url": "https://www.tricare.mil/LifeEvents/Deactivating",
+  "sentences": 38,
+  "chars": 2609,
+  "linkRatio": 0.16
+ },
+ {
+  "id": "web:lifeevents-qle-govt",
+  "url": "https://www.tricare.mil/LifeEvents/QLE/Govt",
+  "sentences": 5,
+  "chars": 647,
+  "linkRatio": 0.13
+ },
+ {
+  "id": "web:lifeevents-baby-adopting",
+  "url": "https://www.tricare.mil/LifeEvents/Baby/Adopting",
+  "sentences": 19,
+  "chars": 1123,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:lifeevents-baby-placement",
+  "url": "https://www.tricare.mil/LifeEvents/Baby/Placement",
+  "sentences": 4,
+  "chars": 514,
+  "linkRatio": 0
+ },
+ {
+  "id": "web:lifeevents-retiring-guardreserve",
+  "url": "https://www.tricare.mil/LifeEvents/Retiring/GuardReserve",
+  "sentences": 30,
+  "chars": 3033,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:lifeevents-retiring-medicalretirement",
+  "url": "https://www.tricare.mil/LifeEvents/Retiring/MedicalRetirement",
+  "sentences": 18,
+  "chars": 1137,
+  "linkRatio": 0.19
+ },
+ {
+  "id": "web:lifeevents-injuredonad-disability",
+  "url": "https://www.tricare.mil/LifeEvents/InjuredonAD/Disability",
+  "sentences": 19,
+  "chars": 1305,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:lifeevents-separating-spouseinmilitary",
+  "url": "https://www.tricare.mil/LifeEvents/Separating/SpouseInMilitary",
+  "sentences": 16,
+  "chars": 1148,
+  "linkRatio": 0.29
+ },
+ {
+  "id": "web:lifeevents-baby-gettingtricareforchild",
+  "url": "https://www.tricare.mil/LifeEvents/Baby/GettingTRICAREforChild",
+  "sentences": 28,
+  "chars": 10533,
+  "linkRatio": 0.02
+ },
+ {
+  "id": "web:lifeevents-baby-pregnancycare",
+  "url": "https://www.tricare.mil/LifeEvents/Baby/PregnancyCare",
+  "sentences": 27,
+  "chars": 1842,
+  "linkRatio": 0.07
+ },
+ {
+  "id": "web:lifeevents-baby-newbornwellbaby",
+  "url": "https://www.tricare.mil/LifeEvents/Baby/NewbornWellBaby",
+  "sentences": 17,
+  "chars": 1047,
+  "linkRatio": 0.07
+ },
+ {
+  "id": "web:lifeevents-moving-prime",
+  "url": "https://www.tricare.mil/LifeEvents/Moving/Prime",
+  "sentences": 13,
+  "chars": 796,
+  "linkRatio": 0.26
+ },
+ {
+  "id": "web:lifeevents-moving-tpr",
+  "url": "https://www.tricare.mil/LifeEvents/Moving/TPR",
+  "sentences": 19,
+  "chars": 1494,
+  "linkRatio": 0.17
+ },
+ {
+  "id": "web:lifeevents-moving-tpo_tpro",
+  "url": "https://www.tricare.mil/LifeEvents/Moving/TPO_TPRO",
+  "sentences": 23,
+  "chars": 2063,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:lifeevents-moving-tse",
+  "url": "https://www.tricare.mil/LifeEvents/Moving/TSE",
+  "sentences": 13,
+  "chars": 831,
+  "linkRatio": 0.23
+ },
+ {
+  "id": "web:lifeevents-moving-tso",
+  "url": "https://www.tricare.mil/LifeEvents/Moving/TSO",
+  "sentences": 12,
+  "chars": 889,
+  "linkRatio": 0.21
+ },
+ {
+  "id": "web:lifeevents-moving-trs_trr",
+  "url": "https://www.tricare.mil/LifeEvents/Moving/TRS_TRR",
+  "sentences": 12,
+  "chars": 993,
+  "linkRatio": 0.15
+ },
+ {
+  "id": "web:lifeevents-moving-tya",
+  "url": "https://www.tricare.mil/LifeEvents/Moving/TYA",
+  "sentences": 17,
+  "chars": 1333,
+  "linkRatio": 0.17
+ },
+ {
+  "id": "web:lifeevents-moving-tfl",
+  "url": "https://www.tricare.mil/LifeEvents/Moving/TFL",
+  "sentences": 11,
+  "chars": 948,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:lifeevents-moving-usfhp",
+  "url": "https://www.tricare.mil/LifeEvents/Moving/USFHP",
+  "sentences": 12,
+  "chars": 892,
+  "linkRatio": 0.11
+ },
+ {
+  "id": "web:lifeevents-divorce-custody",
+  "url": "https://www.tricare.mil/LifeEvents/Divorce/Custody",
+  "sentences": 17,
+  "chars": 1298,
+  "linkRatio": 0.09
+ },
+ {
+  "id": "web:lifeevents-college-healthcareplans",
+  "url": "https://www.tricare.mil/LifeEvents/College/HealthCarePlans",
+  "sentences": 10,
+  "chars": 1910,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:lifeevents-college-graduating",
+  "url": "https://www.tricare.mil/LifeEvents/College/Graduating",
+  "sentences": 8,
+  "chars": 746,
+  "linkRatio": 0.18
+ },
+ {
+  "id": "web:lifeevents-moving-when-deploying-gettingcare",
+  "url": "https://www.tricare.mil/LifeEvents/Moving-When-Deploying/GettingCare",
+  "sentences": 6,
+  "chars": 536,
+  "linkRatio": 0
+ },
+ {
+  "id": "web:lifeevents-moving-when-deploying-remotelocations",
+  "url": "https://www.tricare.mil/LifeEvents/Moving-When-Deploying/RemoteLocations",
+  "sentences": 18,
+  "chars": 1772,
+  "linkRatio": 0.04
+ },
+ {
+  "id": "web:lifeevents-injuredonad-benefits",
+  "url": "https://www.tricare.mil/LifeEvents/InjuredonAD/Benefits",
+  "sentences": 29,
+  "chars": 1549,
+  "linkRatio": 0.09
+ },
+ {
+  "id": "web:lifeevents-injuredonad-transitionva",
+  "url": "https://www.tricare.mil/LifeEvents/InjuredonAD/TransitionVA",
+  "sentences": 17,
+  "chars": 951,
+  "linkRatio": 0.51
+ },
+ {
+  "id": "web:lifeevents-activating-preactbenefits",
+  "url": "https://www.tricare.mil/LifeEvents/Activating/PreActBenefits",
+  "sentences": 36,
+  "chars": 2476,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:lifeevents-baby-pregnancycare-dental",
+  "url": "https://www.tricare.mil/LifeEvents/Baby/PregnancyCare/Dental",
+  "sentences": 19,
+  "chars": 1052,
+  "linkRatio": 0.03
+ },
+ {
+  "id": "web:lifeevents-childturning21",
+  "url": "https://www.tricare.mil/LifeEvents/ChildTurning21",
+  "sentences": 22,
+  "chars": 1654,
+  "linkRatio": 0.21
+ },
+ {
+  "id": "web:coveredservices",
+  "url": "https://www.tricare.mil/CoveredServices",
+  "sentences": 13,
+  "chars": 349,
+  "linkRatio": 0.25
+ },
+ {
+  "id": "web:coveredservices-dental",
+  "url": "https://www.tricare.mil/CoveredServices/Dental",
+  "sentences": 9,
+  "chars": 949,
+  "linkRatio": 0.24
+ },
+ {
+  "id": "web:coveredservices-mental",
+  "url": "https://www.tricare.mil/CoveredServices/Mental",
+  "sentences": 27,
+  "chars": 1943,
+  "linkRatio": 0.15
+ },
+ {
+  "id": "web:coveredservices-reproductive-health",
+  "url": "https://www.tricare.mil/CoveredServices/Reproductive-Health",
+  "sentences": 14,
+  "chars": 1722,
+  "linkRatio": 0.22
+ },
+ {
+  "id": "web:coveredservices-specialneeds",
+  "url": "https://www.tricare.mil/CoveredServices/SpecialNeeds",
+  "sentences": 43,
+  "chars": 2738,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:coveredservices-vision",
+  "url": "https://www.tricare.mil/CoveredServices/Vision",
+  "sentences": 17,
+  "chars": 1601,
+  "linkRatio": 0.16
+ },
+ {
+  "id": "web:coveredservices-howbenefitbecomescovered",
+  "url": "https://www.tricare.mil/CoveredServices/HowBenefitBecomesCovered",
+  "sentences": 1,
+  "chars": 69,
+  "linkRatio": 0.15
+ },
+ {
+  "id": "web:coveredservices-dental-tdp",
+  "url": "https://www.tricare.mil/CoveredServices/Dental/TDP",
+  "sentences": 75,
+  "chars": 4679,
+  "linkRatio": 0.11
+ },
+ {
+  "id": "web:coveredservices-dental-addental",
+  "url": "https://www.tricare.mil/CoveredServices/Dental/ADDental",
+  "sentences": 45,
+  "chars": 3445,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:coveredservices-dental-retireesurvivorbenefit",
+  "url": "https://www.tricare.mil/CoveredServices/Dental/RetireeSurvivorBenefit",
+  "sentences": 13,
+  "chars": 1047,
+  "linkRatio": 0.25
+ },
+ {
+  "id": "web:coveredservices-vision-eyeexams",
+  "url": "https://www.tricare.mil/CoveredServices/Vision/EyeExams",
+  "sentences": 31,
+  "chars": 1797,
+  "linkRatio": 0.15
+ },
+ {
+  "id": "web:coveredservices-mental-gettingmhcare",
+  "url": "https://www.tricare.mil/CoveredServices/Mental/GettingMHCare",
+  "sentences": 23,
+  "chars": 2017,
+  "linkRatio": 0.06
+ },
+ {
+  "id": "web:coveredservices-dental-ngrdental",
+  "url": "https://www.tricare.mil/CoveredServices/Dental/NGRDental",
+  "sentences": 21,
+  "chars": 1344,
+  "linkRatio": 0.11
+ },
+ {
+  "id": "web:coveredservices-mental-mentalhealthappts",
+  "url": "https://www.tricare.mil/CoveredServices/Mental/MentalHealthAppts",
+  "sentences": 5,
+  "chars": 3035,
+  "linkRatio": 0.09
+ },
+ {
+  "id": "web:coveredservices-vision-glassescontacts",
+  "url": "https://www.tricare.mil/CoveredServices/Vision/GlassesContacts",
+  "sentences": 23,
+  "chars": 1697,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:coveredservices-isitcovered-urgentcare",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/UrgentCare",
+  "sentences": 15,
+  "chars": 934,
+  "linkRatio": 0.14
+ },
+ {
+  "id": "web:coveredservices-isitcovered-emergencycare",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/EmergencyCare",
+  "sentences": 22,
+  "chars": 1114,
+  "linkRatio": 0.06
+ },
+ {
+  "id": "web:coveredservices-isitcovered-mentalhealththerapeuticservices",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/MentalHealthTherapeuticServices",
+  "sentences": 35,
+  "chars": 1776,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:coveredservices-isitcovered-assistedreproductiveservices",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/AssistedReproductiveServices",
+  "sentences": 68,
+  "chars": 3869,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:coveredservices-isitcovered-birthcontrol",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/BirthControl",
+  "sentences": 26,
+  "chars": 1184,
+  "linkRatio": 0.06
+ },
+ {
+  "id": "web:coveredservices-isitcovered-infertilitytreatment",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/InfertilityTreatment",
+  "sentences": 17,
+  "chars": 709,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:coveredservices-isitcovered-prenatalcare",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/PrenatalCare",
+  "sentences": 32,
+  "chars": 1532,
+  "linkRatio": 0.01
+ },
+ {
+  "id": "web:coveredservices-isitcovered-wellwomanexam",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/WellWomanExam",
+  "sentences": 19,
+  "chars": 1233,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:coveredservices-isitcovered-appliedbehavioranalysis",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/AppliedBehaviorAnalysis",
+  "sentences": 1,
+  "chars": 164,
+  "linkRatio": 0.25
+ },
+ {
+  "id": "web:coveredservices-isitcovered-durablemedicalequipment",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/DurableMedicalEquipment",
+  "sentences": 33,
+  "chars": 2923,
+  "linkRatio": 0.01
+ },
+ {
+  "id": "web:coveredservices-isitcovered-hospicecare",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/HospiceCare",
+  "sentences": 55,
+  "chars": 2506,
+  "linkRatio": 0.06
+ },
+ {
+  "id": "web:coveredservices-isitcovered-wellchildcare",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/WellChildCare",
+  "sentences": 18,
+  "chars": 816,
+  "linkRatio": 0.1
+ },
+ {
+  "id": "web:coveredservices-isitcovered-chiropracticcare",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/ChiropracticCare",
+  "sentences": 4,
+  "chars": 572,
+  "linkRatio": 0.12
+ },
+ {
+  "id": "web:coveredservices-isitcovered-breastpumpssupplies",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/BreastPumpsSupplies",
+  "sentences": 41,
+  "chars": 2704,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:coveredservices-isitcovered-eyeexams",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/EyeExams",
+  "sentences": 18,
+  "chars": 871,
+  "linkRatio": 0.26
+ },
+ {
+  "id": "web:coveredservices-isitcovered-specialtydrugs",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/SpecialtyDrugs",
+  "sentences": 19,
+  "chars": 1489,
+  "linkRatio": 0.11
+ },
+ {
+  "id": "web:coveredservices-isitcovered-ambulanceservices",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/AmbulanceServices",
+  "sentences": 16,
+  "chars": 1080,
+  "linkRatio": 0.07
+ },
+ {
+  "id": "web:coveredservices-isitcovered-lasiksurgery",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/LASIKSurgery",
+  "sentences": 2,
+  "chars": 51,
+  "linkRatio": 0.09
+ },
+ {
+  "id": "web:coveredservices-isitcovered-substanceusedisordertreatment",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/SubstanceUseDisorderTreatment",
+  "sentences": 13,
+  "chars": 446,
+  "linkRatio": 0.49
+ },
+ {
+  "id": "web:coveredservices-isitcovered-physicaltherapy",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/PhysicalTherapy",
+  "sentences": 27,
+  "chars": 1423,
+  "linkRatio": 0.02
+ },
+ {
+  "id": "web:coveredservices-isitcovered-partialhospitalization",
+  "url": "https://www.tricare.mil/CoveredServices/IsItCovered/PartialHospitalization",
+  "sentences": 11,
+  "chars": 843,
+  "linkRatio": 0.03
+ },
+ {
+  "id": "web:patientresources-claims",
+  "url": "https://www.tricare.mil/PatientResources/Claims",
+  "sentences": 25,
+  "chars": 1655,
+  "linkRatio": 0.15
+ },
+ {
+  "id": "web:patientresources-claims-medicalclaims",
+  "url": "https://www.tricare.mil/PatientResources/Claims/MedicalClaims",
+  "sentences": 117,
+  "chars": 11551,
+  "linkRatio": 0.06
+ },
+ {
+  "id": "web:patientresources-claims-pharmacyclaims",
+  "url": "https://www.tricare.mil/PatientResources/Claims/PharmacyClaims",
+  "sentences": 67,
+  "chars": 5090,
+  "linkRatio": 0.05
+ },
+ {
+  "id": "web:patientresources-claims-dental",
+  "url": "https://www.tricare.mil/PatientResources/Claims/Dental",
+  "sentences": 8,
+  "chars": 1097,
+  "linkRatio": 0.07
+ },
+ {
+  "id": "web:patientresources-claims-thirdpartyliability",
+  "url": "https://www.tricare.mil/PatientResources/Claims/ThirdPartyLiability",
+  "sentences": 8,
+  "chars": 789,
+  "linkRatio": 0.14
+ },
+ {
+  "id": "web:patientresources-forms-claimforms",
+  "url": "https://www.tricare.mil/PatientResources/Forms/ClaimForms",
+  "sentences": 5,
+  "chars": 166,
+  "linkRatio": 0.51
+ },
+ {
+  "id": "web:patientresources-claims-appeals",
+  "url": "https://www.tricare.mil/PatientResources/Claims/Appeals",
+  "sentences": 91,
+  "chars": 6791,
+  "linkRatio": 0.01
+ },
+ {
+  "id": "web:gettingcare-types-of-care",
+  "url": "https://www.tricare.mil/GettingCare/Types-of-Care",
+  "sentences": 11,
+  "chars": 238,
+  "linkRatio": 0.54
+ },
+ {
+  "id": "web:gettingcare-referralspreauth",
+  "url": "https://www.tricare.mil/GettingCare/ReferralsPreAuth",
+  "sentences": 65,
+  "chars": 6968,
+  "linkRatio": 0.08
+ },
+ {
+  "id": "web:gettingcare-appointments-emergency",
+  "url": "https://www.tricare.mil/GettingCare/Appointments/Emergency",
+  "sentences": 25,
+  "chars": 1353,
+  "linkRatio": 0.12
+ }
+]

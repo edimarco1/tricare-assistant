@@ -1,0 +1,69 @@
+Usually, no. TRICARE coverage for biological and adopted children ends at age 211. Your child may still be covered until age 23 or graduation, whichever comes first, if they are unmarried, enrolled full time at an approved college, and you provide at least 50% of their financial support2. A child who is severely disabled or incapacitated may keep TRICARE past the normal age limits4. If your child marries, they are no longer TRICARE-eligible as your dependent3. If coverage ends, your child may be able to buy TRICARE Young Adult (TYA), which has premiums, or the Continued Health Care Benefit Program (CHCBP)123.
+
+Is your son enrolled full time at an approved college, do you provide at least half of his financial support, or is he married or severely disabled?
+
+What the source says
+
+“TRICARE eligibility for biological and adopted children ends at age 21.”
+
+Verified quote
+[1] Children Turning 21
+
+“Your child can get TRICARE until their 23rd birthday or graduation (whichever is first) if your child:”
+
+Verified quote
+[2] Children Turning 21
+
+“Depends on the sponsor for at least 50% of their financial support”
+
+Verified quote
+[2] Children Turning 21
+
+“If your child is severely disabled or incapacitated, they may be eligible to get TRICARE beyond the normal age limits (21 or 23).”
+
+Verified quote
+[4] Children Turning 21
+Sources
+1
+Children Turning 21
+2
+Children Turning 21
+Full-Time Student
+3
+Children Turning 21
+Marriage
+4
+Children Turning 21
+Disability
+Related questions
+What documents do I need to extend my child's TRICARE past age 21?
+How do I buy TRICARE Young Adult coverage for my child?
+How I found this
+4 searches · 3 model calls
+Planning searches · Breaking the question into searches
+Model call (plan) · claude-haiku-5.5 · 703 tokens
+1.0 s
+Searching · Round 1: 4 searches
+GET /api/search?q=TRICARE+dependent+coverage+age+21
+8 results · top: Children Turning 21
+222 ms
+GET /api/search?q=TRICARE+age+limit+adult+child+eligibility
+8 results · top: Children Turning 21
+286 ms
+GET /api/search?q=TRICARE+21+year+old+dependent+student+extension
+8 results · top: Children Turning 21
+195 ms
+GET /api/search?q=TRICARE+Prime+Select+coverage+ends+age+21
+8 results · top: Children Turning 21
+269 ms
+GET /api/chunks?ids=... (2 related sections)
+Checking relevance · Checking 12 results for relevance
+Model call (judge) · claude-haiku-5.5 · 2,499 tokens
+1.4 s
+6 relevant; coverage looks complete
+Writing answer · Writing answer from 6 sources
+Packing context · Context: 6 sources, ~881 tokens (budget 3500)
+Model call (answer) · claude-haiku-5.5 · 3,007 tokens
+5.0 s
+
+4 searches · 3 model calls · $0.0010 · 8.0s

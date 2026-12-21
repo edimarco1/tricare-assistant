@@ -1,0 +1,742 @@
+{
+ "summary": {
+  "escalations": 0,
+  "config": {
+   "model": "anthropic/claude-haiku-5.5",
+   "filter": "score",
+   "rounds": 1,
+   "vec": false,
+   "budget": 3500
+  },
+  "n": 16,
+  "errors": 0,
+  "retrievalPct": 100,
+  "statusPct": 94,
+  "factRecallPct": 75,
+  "avgSeconds": 4.5,
+  "avgCostUsd": 0.00076,
+  "avgPromptTokens": 4040,
+  "avgLlmCalls": 1.9,
+  "totalCostUsd": 0.0122
+ },
+ "results": [
+  {
+   "id": "known-prime-fee-groupB",
+   "turn": 0,
+   "q": "hey whats the prime enrollmnt fee for a retiree family in group b for 2027?",
+   "tags": [
+    "known",
+    "core"
+   ],
+   "status": "answered",
+   "statusOk": true,
+   "retrieval": true,
+   "facts": "1/1",
+   "factsMissing": [],
+   "quotes": 4,
+   "quotesOk": true,
+   "summary": "For a retiree family in Group B on TRICARE Prime, the annual enrollment fee in the 2027 cost sheet is $960 for a family, and $480 for an individual [1]. If you are in the TRICARE Prime Demo, enrollment fees are waived for the first 12 months, regardless of when you enroll, and you pay fees after that first year [1]. Group B means your sponsor's initial enlistment or appointment was on or after Jan. 1, 2018 [1].",
+   "quoteTexts": [
+    "[1] You’re in Group B if your sponsor’s initial enlistment or appointment occurred on or after Jan. 1, 2018.",
+    "[1] Your enrollment fees are waived for the first 12 months, regardless of when you enroll.",
+    "[1] After the first year, you’ll pay enrollment fees.",
+    "[1] Costs for Retirees and Their Family Members in Group B | Cost Type: Enrollment fee (annual) | TRICARE Prime: Individual: $480 Family: $960 | TRICARE Select: Individual: $616.92 Family: $1,233.96"
+   ],
+   "citations": [
+    "[1] TRICARE Costs and Fees Sheet 2027 > TRICARE PRIME AND TRICARE SELECT PLANS > Costs for Retirees and Their Family Members in Group B p.5 (pdf:2027-costs-fees#s9)"
+   ],
+   "queries": [
+    "TRICARE Prime enrollment fee Group B 2027",
+    "TRICARE Prime retiree family enrollment fees",
+    "Group B retiree TRICARE Prime annual fees",
+    "TRICARE Prime enrollment fee schedule 2027"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 5137,
+    "completionTokens": 808,
+    "costUsd": 0.0009177,
+    "ms": 4984,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "known-home-delivery-generic",
+   "turn": 0,
+   "q": "how much r generic meds thru home delivery",
+   "tags": [
+    "known",
+    "core"
+   ],
+   "status": "answered",
+   "statusOk": true,
+   "retrieval": true,
+   "facts": "0/1",
+   "factsMissing": [
+    "$14"
+   ],
+   "quotes": 4,
+   "quotesOk": true,
+   "summary": "For medically retired sponsors and their family members, and for survivors of active duty service members, generic formulary drugs through TRICARE Pharmacy Home Delivery cost $0 for up to a 90-day supply [4]. These amounts are frozen at 2017 rates under Section 702 of the NDAA for FY 2018, so they apply only to those groups [1][4]. Other beneficiaries pay copayments that apply to home delivery, and the sources do not list the generic home delivery amount for them [2][3]. Active duty service members worldwide and TRICARE Prime Remote beneficiaries in the U.S. pay no cost for home delivery [2].",
+   "quoteTexts": [
+    "[4] Pharmacy Type: Military pharmacy Up to a 90-day supply | Generic Formulary Drug Costs: $0 | Brand-Name Formulary Drug Costs: $0 | Non-Formulary Drug Costs: Generally not available without medical necessity",
+    "[4] Pharmacy Type: TRICARE Pharmacy Home Delivery Up to a 90-day supply | Generic Formulary Drug Costs: $0 | Brand-Name Formulary Drug Costs: $20 | Non-Formulary Drug Costs: $49",
+    "[1] Note: Section 702 of the NDAA for FY 2018 froze pharmacy copayments at the 2017 rates for medically retired service members and their family members and survivors of active duty service members.",
+    "[2] There’s no cost for TRICARE Pharmacy Home Delivery for active duty service members worldwide and TRICARE Prime Remote beneficiaries in the U.S. For all other beneficiaries, copayments apply."
+   ],
+   "citations": [
+    "[1] TRICARE Pharmacy Program Handbook > Costs > ALL OTHERS > Military Pharmacies, Home Delivery, and Retail Network Pharmacies p.19 (pdf:pharmacy-hb#s56)",
+    "[2] TRICARE Pharmacy Program Handbook > TRICARE Pharmacy Options > TRICARE PHARMACY HOME DELIVERY p.9 (pdf:pharmacy-hb#s15)",
+    "[3] TRICARE Pharmacy Program Handbook > TRICARE Pharmacy Options > CERTAIN MAINTENANCE DRUGS > Figure 2.1 TRICARE Pharmacy Home Delivery Registration Methods p.11 (pdf:pharmacy-hb#s19)",
+    "[4] Pharmacy Costs > Pharmacy Costs > Costs for medically retired sponsors and certain survivors (web:costs-pharmacycosts#s4)"
+   ],
+   "queries": [
+    "TRICARE home delivery generic medication copayment",
+    "TRICARE pharmacy copayment generic drugs 90-day supply",
+    "home delivery generic prescription cost TRICARE",
+    "TRICARE Pharmacy Home Delivery generic cost-share"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 4600,
+    "completionTokens": 447,
+    "costUsd": 0.0006835000000000001,
+    "ms": 3225,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "known-qle-baby",
+   "turn": 0,
+   "q": "we just had a baby!! how long do i have to change our tricare plan",
+   "tags": [
+    "known",
+    "core"
+   ],
+   "status": "answered",
+   "statusOk": true,
+   "retrieval": true,
+   "facts": "1/1",
+   "factsMissing": [],
+   "quotes": 4,
+   "quotesOk": true,
+   "summary": "If a baby is born, you must register your child in DEERS for TRICARE coverage. In the United States (stateside), register within 90 days of the birth [2]. Overseas, register within 120 days of the birth [2]. Children of active duty service members (ADSMs) are automatically enrolled, and those families then have 90 days to make eligible enrollment changes [2]. There is no automatic enrollment for children of retirees [2]. A birth is a qualifying life event that opens a 90-day window to change your plan outside TRICARE Open Season [1][3].",
+   "quoteTexts": [
+    "[2] When a child is born, adopted, or placed in your home by court appointment, you must register your child in DEERS for TRICARE coverage.",
+    "[2] Stateside: Register your child in DEERS within 90 days of your child’s birth, adoption, or court appointment.",
+    "[2] Overseas: Register your child in DEERS within 120 days of your child’s birth, adoption, or court appointment.",
+    "[2] Children of ADSMs are automatically enrolled in TRICARE Prime if living in a PSA. If not in a PSA, the child is automatically enrolled in TRICARE Select. You have 90 days to make eligible enrollment changes."
+   ],
+   "citations": [
+    "[1] Qualifying Life Events > Qualifying Life Events > What Is Considered a Qualifying Life Event? (web:lifeevents#s1)",
+    "[2] TRICARE Qualifying Life Events Fact Sheet (November 2025) > NEWBORN, ADOPTED, OR COURT-APPOINTED CHILDREN p.3 (pdf:qles-fs#s8)",
+    "[3] Qualifying Life Events > Qualifying Life Events (web:lifeevents#s0)"
+   ],
+   "queries": [
+    "TRICARE qualifying life event birth of child",
+    "TRICARE Prime Select change enrollment deadline",
+    "add newborn TRICARE enrollment 90 days",
+    "TRICARE plan change after childbirth"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 4017,
+    "completionTokens": 388,
+    "costUsd": 0.0005957,
+    "ms": 3203,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "multi-retiree-prime-vs-select",
+   "turn": 0,
+   "q": "im retired army (joined 2010) and under 65. is prime or select cheaper for me n my wife per year?? also do my meds cost more w/ one or the other",
+   "tags": [
+    "known",
+    "multi",
+    "core"
+   ],
+   "status": "clarify",
+   "statusOk": true,
+   "retrieval": true,
+   "facts": "2/2",
+   "factsMissing": [],
+   "quotes": 4,
+   "quotesOk": true,
+   "summary": "Because you joined before 2018, you are in Group A [2]. For you and your wife, Prime's yearly enrollment fee is $792.96 with a $0 deductible, while Select's is $388.92 plus a $300 family deductible [1]. Prime's enrollment fee is waived if you are under 65 and have Medicare Part A and Part B [1]. If you were classified as medically retired, Select's enrollment fee is $0, and Prime's fee stays at your frozen rate [1][3]. The sources do not cover prescription medication costs, so I cannot compare those.",
+   "clarifying": "Do you and your wife have Medicare Part A and Part B, and were you classified as medically retired in DEERS?",
+   "quoteTexts": [
+    "[1] Cost Type: Enrollment fee (annual) | TRICARE Prime — Group A: Individual: $396 Family: $792.96 Medically retired sponsors, their family members, and survivors: See the table below for your enrollment fee. Note: Your enrollment fee is waived if you’re under age 65 and you have Medicare Part A and Part B. | TRICARE Select — Group A: Individual: $193.92 Family: $388.92 Individual and family: $0 for medically retired sponsors, their family members, and survivors",
+    "[1] Cost Type: Deductible (annual) | TRICARE Prime — Group A: $0 | TRICARE Select — Group A: Individual: $150 Family: $300",
+    "[1] Cost Type: Catastrophic cap (annual) | TRICARE Prime — Group A: $3,000 per family | TRICARE Select — Group A: $4,538 per family $3,000 per family for medically retired sponsors, their family members, and survivors",
+    "[1] Cost Type: Preventive care | TRICARE Prime — Group A: Network: $0 Non-network: Point-of-service fees | TRICARE Select — Group A: Network or non-network: $0"
+   ],
+   "citations": [
+    "[1] Health Plan Costs > Health Plan Costs > TRICARE Prime & TRICARE Select, Retirees, their family members & all others, Group A > Costs for all retirees, their family members, survivors, and others (web:costs-compare#s2)",
+    "[2] TRICARE Costs and Fees Sheet 2027 > TRICARE PRIME AND TRICARE SELECT PLANS > Costs for Retirees and Their Family Members in Group A p.4 (pdf:2027-costs-fees#s8)",
+    "[3] Health Plan Costs > Health Plan Costs > TRICARE Prime & TRICARE Select, Retirees, their family members & all others, Group A > TRICARE Prime enrollment fee for medically retired sponsors, their family members, and survivors in Group A (web:costs-compare#s3)"
+   ],
+   "queries": [
+    "TRICARE Prime vs Select annual cost retirees under 65",
+    "TRICARE Prime Select enrollment fee deductible copayment",
+    "TRICARE Group B retiree plan costs spouse",
+    "TRICARE pharmacy copayment retail network home delivery Prime Select"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 6443,
+    "completionTokens": 1512,
+    "costUsd": 0.0014003,
+    "ms": 8553,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "vague-meds",
+   "turn": 0,
+   "q": "how do i get my meds",
+   "tags": [
+    "vague",
+    "core"
+   ],
+   "status": "answered",
+   "statusOk": true,
+   "retrieval": true,
+   "facts": null,
+   "quotes": 4,
+   "quotesOk": true,
+   "summary": "You have a few options. You can fill certain prescriptions at a TRICARE retail network pharmacy, where you pay the copayment; Accredo is the main retail specialty pharmacy, and you can find other network pharmacies at esrx.com/findpharmacy [1]. You can also switch prescriptions to home delivery online, through the Express Scripts Pharmacy mobile app, by having your provider e-prescribe, by calling Express Scripts at 877-363-1433, or by mailing an order form; your first shipment usually arrives within two weeks [2]. Some specialty drugs and certain maintenance drugs must go through TRICARE Pharmacy Home Delivery, and after two courtesy refills at a retail pharmacy you pay the full cost [1]. To refill, order online, by phone at 877-363-1303, or by mail, and approve refills at least two weeks before your supply runs out [4]. A military pharmacy is another option for specialty drugs [3].",
+   "quoteTexts": [
+    "[1] You may be able to fill your specialty drug prescription at TRICARE retail network pharmacies, including Accredo.",
+    "[1] To find a TRICARE retail network pharmacy that can fill your specialty drug prescription, go to esrx.com/findpharmacy.",
+    "[1] In some cases, you must fill certain specialty drugs prescriptions through TRICARE Pharmacy Home Delivery.",
+    "[1] In these cases, you can get two courtesy refills at a TRICARE retail network pharmacy."
+   ],
+   "citations": [
+    "[1] TRICARE Pharmacy Program Handbook > Specialty Prescription Drug Services > FILLING SPECIALTY PRESCRIPTION DRUGS > TRICARE Retail Network Pharmacies p.17 (pdf:pharmacy-hb#s47)",
+    "[2] Home Delivery > Home Delivery > Switch to Home Delivery > Switch Retail Prescriptions to Home Delivery (web:coveredservices-pharmacy-fillprescriptions-homedelivery#s6)",
+    "[3] TRICARE Pharmacy Program Handbook > Specialty Prescription Drug Services > FILLING SPECIALTY PRESCRIPTION DRUGS > TRICARE Pharmacy Home Delivery p.18 (pdf:pharmacy-hb#s48)",
+    "[4] Home Delivery > Home Delivery > Refill Prescriptions (web:coveredservices-pharmacy-fillprescriptions-homedelivery#s5)"
+   ],
+   "queries": [
+    "TRICARE prescription medication refill options",
+    "TRICARE retail network pharmacy vs home delivery",
+    "TRICARE Pharmacy Home Delivery how to order",
+    "TRICARE prescription copayment pharmacy access"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 4435,
+    "completionTokens": 545,
+    "costUsd": 0.0007160000000000001,
+    "ms": 3650,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "vague-cost",
+   "turn": 0,
+   "q": "what does tricare cost",
+   "tags": [
+    "vague",
+    "core"
+   ],
+   "status": "clarify",
+   "statusOk": true,
+   "retrieval": true,
+   "facts": null,
+   "quotes": 4,
+   "quotesOk": true,
+   "summary": "If you have TRICARE Prime, you must pay an enrollment fee unless you are active duty, an active duty family member, a transitional survivor, or under 65 with Medicare Part A and Part B [1]. Group A may have the fee waived, but the waiver does not apply to Group B [1]. For Group A medically retired sponsors, family members, and survivors, the fee depends on when you were classified in DEERS; for example, the individual fee is $396 and the family fee is $792.96 for classifications starting Jan. 1, 2027 [3]. Copayments are fixed dollar amounts for covered services, and cost-shares are percentages of the cost, though active duty service members do not pay copayments or cost-shares [2]. The sources do not list dollar amounts for deductibles or most copayments. Enrollment fees, deductibles, and copayments count toward your catastrophic cap, which is the most you pay out of pocket each year for covered services [2][4].",
+   "clarifying": "Which TRICARE plan are you in, and are you in Group A or Group B (and, if you are medically retired or a survivor, when were you classified in DEERS)?",
+   "quoteTexts": [
+    "[1] If you have TRICARE Prime, you must pay enrollment fees, unless you’re:",
+    "[1] If you’re in Group A, you may have your TRICARE Prime enrollment fee waived. Check with your regional contractor for details.",
+    "[3] Your enrollment fee freezes at the rate when you were classified in DEERS as medically retired or as a survivor and enrolled in TRICARE Prime.",
+    "[4] TRICARE Prime and TRICARE Select enrollees: You no longer pay enrollment fees once you meet your catastrophic cap for the calendar year."
+   ],
+   "citations": [
+    "[1] TRICARE Prime Enrollment Fees > TRICARE Prime Enrollment Fees (web:plans-enroll-prime-enrollmentfees#s0)",
+    "[2] Cost Terms > Cost Terms (web:costs-cost-terms#s0~1)",
+    "[3] Health Plan Costs > Health Plan Costs > TRICARE Prime & TRICARE Select, Retirees, their family members & all others, Group A > TRICARE Prime enrollment fee for medically retired sponsors, their family members, and survivors in Group A (web:costs-compare#s3)",
+    "[4] Catastrophic Cap > Catastrophic Cap > What costs count toward my catastrophic cap? (web:costs-cost-terms-catastrophic-cap#s1)"
+   ],
+   "queries": [
+    "TRICARE costs enrollment fees",
+    "TRICARE deductibles copayments cost-share",
+    "TRICARE Prime Select premiums 2025",
+    "TRICARE catastrophic cap out-of-pocket"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 4410,
+    "completionTokens": 1368,
+    "costUsd": 0.001125,
+    "ms": 7067,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "vague-kid",
+   "turn": 0,
+   "q": "is my kid covered still? he turned 21",
+   "tags": [
+    "vague"
+   ],
+   "status": "clarify",
+   "statusOk": true,
+   "retrieval": true,
+   "facts": null,
+   "quotes": 4,
+   "quotesOk": true,
+   "summary": "Usually, TRICARE coverage for a child ends at age 21 [3]. He may still be covered until his 23rd birthday or graduation, whichever comes first, if he is enrolled full time at an approved college, is not married, and you provide at least 50% of his financial support [1]. A child who is severely disabled or incapacitated may get TRICARE beyond the normal age limits [2]. If he no longer qualifies, he may buy TRICARE Young Adult, which has monthly premiums and is available until age 26 [3][4][5]. If he does not qualify for TYA, he may buy the Continued Health Care Benefit Program [3]. You have 90 days after his 21st birthday to change your TRICARE health plan [3].",
+   "clarifying": "Is he a full-time student at an approved college, is he unmarried, do you provide at least half his financial support, or does he have a severe disability?",
+   "quoteTexts": [
+    "[3] TRICARE eligibility for biological and adopted children ends at age 21.",
+    "[1] Your child can get TRICARE until their 23rd birthday or graduation (whichever is first) if your child:",
+    "[1] Depends on the sponsor for at least 50% of their financial support",
+    "[2] If your child is severely disabled or incapacitated, they may be eligible to get TRICARE beyond the normal age limits (21 or 23)."
+   ],
+   "citations": [
+    "[1] Children Turning 21 > Children Turning 21 > Age Limit Exceptions > Full-Time Student (web:lifeevents-childturning21#s3)",
+    "[2] Children Turning 21 > Children Turning 21 > Age Limit Exceptions > Disability (web:lifeevents-childturning21#s5)",
+    "[3] Children Turning 21 > Children Turning 21 (web:lifeevents-childturning21#s0)",
+    "[4] TRICARE Choices for National Guard and Reserve Handbook > Other TRICARE Options > TRICARE YOUNG ADULT p.10 (pdf:ngr-hb#s32)",
+    "[5] Adopting a Child > Adopting a Child > TRICARE Coverage (web:lifeevents-baby-adopting#s1)"
+   ],
+   "queries": [
+    "TRICARE dependent coverage age 21",
+    "TRICARE eligibility children turning 21",
+    "TRICARE age limit adult child coverage",
+    "TRICARE Prime Select dependent age 21 end"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 2964,
+    "completionTokens": 1087,
+    "costUsd": 0.0008399,
+    "ms": 6508,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "followup-catcap",
+   "turn": 0,
+   "q": "whats the catastrophic cap for retirees in group a on prime",
+   "tags": [
+    "known",
+    "multi-turn",
+    "core"
+   ],
+   "status": "answered",
+   "statusOk": true,
+   "retrieval": true,
+   "facts": "1/1",
+   "factsMissing": [],
+   "quotes": 4,
+   "quotesOk": true,
+   "summary": "For Group A retirees, their family members, survivors, and others enrolled in TRICARE Prime, the catastrophic cap is $3,000 per family [1][2]. Once you reach this cap, you no longer pay enrollment fees for the rest of the calendar year [3]. Source [4] lists the same $3,000 per family cap for Group A people who are not active duty family members and are on TRICARE Prime.",
+   "quoteTexts": [
+    "[1] Cost Type: Catastrophic cap (annual) | TRICARE Prime — Group A: $3,000 per family | TRICARE Select — Group A: $4,538 per family $3,000 per family for medically retired sponsors, their family members, and survivors",
+    "[2] Costs for Retirees and Their Family Members in Group A | Cost Type: Catastrophic cap (annual) | TRICARE Prime: $3,000 per family | TRICARE Select: $4,538 per family $3,000 per family for medically retired sponsors, their family members, and survivors",
+    "[4] My Status: Other than active duty family member | Group A Catastrophic Cap: TRICARE Prime: $3,000 per family TRICARE Select: $4,381 per family | Group B Catastrophic Cap: TRICARE Prime or TRICARE Select: $4,635 per family",
+    "[3] TRICARE Prime and TRICARE Select enrollees: You no longer pay enrollment fees once you meet your catastrophic cap for the calendar year."
+   ],
+   "citations": [
+    "[1] Health Plan Costs > Health Plan Costs > TRICARE Prime & TRICARE Select, Retirees, their family members & all others, Group A > Costs for all retirees, their family members, survivors, and others (web:costs-compare#s2)",
+    "[2] TRICARE Costs and Fees Sheet 2027 > TRICARE PRIME AND TRICARE SELECT PLANS > Costs for Retirees and Their Family Members in Group A p.4 (pdf:2027-costs-fees#s8)",
+    "[3] Catastrophic Cap > Catastrophic Cap > What costs count toward my catastrophic cap? (web:costs-cost-terms-catastrophic-cap#s1)",
+    "[4] Catastrophic Cap > Catastrophic Cap > What is my catastrophic cap? > TRICARE Prime and TRICARE Select (web:costs-cost-terms-catastrophic-cap#s3)"
+   ],
+   "queries": [
+    "TRICARE Prime catastrophic cap amount retirees",
+    "Group A retiree catastrophic cap TRICARE",
+    "TRICARE Prime out-of-pocket maximum Group A",
+    "catastrophic cap TRICARE Prime cost-share"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 4991,
+    "completionTokens": 377,
+    "costUsd": 0.0006876,
+    "ms": 3277,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "followup-catcap",
+   "turn": 1,
+   "q": "ok and what about if were on select instead",
+   "tags": [
+    "known",
+    "multi-turn",
+    "core"
+   ],
+   "status": "clarify",
+   "statusOk": false,
+   "retrieval": true,
+   "facts": "1/1",
+   "factsMissing": [],
+   "quotes": 4,
+   "quotesOk": true,
+   "summary": "For Group A medically retired sponsors, their family members, and survivors on TRICARE Select, the catastrophic cap is $3,000 per family [1][4]. For other Group A retirees and family members on TRICARE Select, the sources give two different amounts: $4,538 per family in the cost sheet and table [1][4], and $4,381 per family in the catastrophic cap pages [2][3]. Because the sources disagree, you can contact your TRICARE contractor to confirm your exact cap [5].",
+   "clarifying": "Is the sponsor medically retired, or are you a survivor of a sponsor who died on active duty or was medically retired?",
+   "quoteTexts": [
+    "[1] Costs for Retirees and Their Family Members in Group A | Cost Type: Catastrophic cap (annual) | TRICARE Prime: $3,000 per family | TRICARE Select: $4,538 per family $3,000 per family for medically retired sponsors, their family members, and survivors",
+    "[2] My Status: Survivor of active duty deceased sponsor or medically retired uniformed service member and family members | Group A Catastrophic Cap: TRICARE Prime or TRICARE Select: $3,000 per family | Group B Catastrophic Cap: TRICARE Prime or TRICARE Select: $4,635 per family",
+    "[2] My Status: Other than active duty family member | Group A Catastrophic Cap: TRICARE Prime: $3,000 per family TRICARE Select: $4,381 per family | Group B Catastrophic Cap: TRICARE Prime or TRICARE Select: $4,635 per family",
+    "[4] Cost Type: Catastrophic cap (annual) | TRICARE Prime — Group A: $3,000 per family | TRICARE Select — Group A: $4,538 per family $3,000 per family for medically retired sponsors, their family members, and survivors"
+   ],
+   "citations": [
+    "[1] TRICARE Costs and Fees Sheet 2027 > TRICARE PRIME AND TRICARE SELECT PLANS > Costs for Retirees and Their Family Members in Group A p.4 (pdf:2027-costs-fees#s8)",
+    "[2] Catastrophic Cap > Catastrophic Cap > What is my catastrophic cap? > TRICARE Prime and TRICARE Select (web:costs-cost-terms-catastrophic-cap#s3)",
+    "[3] Catastrophic Cap > Catastrophic Cap > Catastrophic Cap Scenarios (web:costs-cost-terms-catastrophic-cap#s7)",
+    "[4] Health Plan Costs > Health Plan Costs > TRICARE Prime & TRICARE Select, Retirees, their family members & all others, Group A > Costs for all retirees, their family members, survivors, and others (web:costs-compare#s2)",
+    "[5] Catastrophic Cap > Catastrophic Cap > Catastrophic Cap Scenarios (web:costs-cost-terms-catastrophic-cap#s7~1)"
+   ],
+   "queries": [
+    "TRICARE Select catastrophic cap Group A retirees",
+    "TRICARE Select catastrophic cap family members survivors",
+    "TRICARE Select out-of-pocket maximum Group A",
+    "catastrophic cap TRICARE Select calendar year"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 5522,
+    "completionTokens": 1039,
+    "costUsd": 0.0010717,
+    "ms": 5726,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "guard-activation",
+   "turn": 0,
+   "q": "im in the national guard n just got orders for 45 days active duty, does my family get tricare during that",
+   "tags": [
+    "known"
+   ],
+   "status": "answered",
+   "statusOk": true,
+   "retrieval": true,
+   "facts": "0/1",
+   "factsMissing": [
+    "30 days"
+   ],
+   "quotes": 4,
+   "quotesOk": true,
+   "summary": "Likely yes, based on the sources. Your spouse and children are covered by TRICARE when you are covered, and this includes when you are on active duty [1]. Family members of activated National Guard and Reserve members can take part in TRICARE Prime Option: Uniformed Services Family Health Plan if they live in a USFHP service area [3]. Your family must be registered as your dependents in DEERS, the Defense Enrollment Eligibility Reporting System, before they can get any TRICARE benefits [1][2]. The sources do not state the exact day coverage starts for a 45-day order, so check with TRICARE or DEERS to confirm the start date.",
+   "quoteTexts": [
+    "[1] Your spouse and children are covered by TRICARE when you're covered.",
+    "[1] When on active duty",
+    "[1] They must be registered as your \"dependents\" in the Defense Enrollment Eligibility Reporting System (DEERS).",
+    "[3] Family members of activated National Guard and Reserve members"
+   ],
+   "citations": [
+    "[1] National Guard or Reserve Members > National Guard or Reserve Members > Family Member Coverage (web:plans-new-newngrm#s4)",
+    "[2] Family Members of National Guard or Reserve Members > Family Members of National Guard or Reserve Members (web:plans-new-newfngrm#s0)",
+    "[3] TRICARE Prime Option: Uniformed Services Family Health Plan > TRICARE Prime Option: Uniformed Services Family Health Plan > Eligibility > Who Can Participate (web:plans-healthplans-usfhp#s1)"
+   ],
+   "queries": [
+    "National Guard active duty family TRICARE eligibility",
+    "TRICARE coverage 45 days active duty orders",
+    "Reserve component member active duty family member coverage",
+    "TRICARE Prime TRICARE Select activated Guard family"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 3363,
+    "completionTokens": 930,
+    "costUsd": 0.0008013,
+    "ms": 5332,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "dental-braces",
+   "turn": 0,
+   "q": "does the active duty dental program cover braces?",
+   "tags": [
+    "pdf"
+   ],
+   "status": "not_found",
+   "statusOk": true,
+   "retrieval": true,
+   "facts": null,
+   "quotes": 3,
+   "quotesOk": true,
+   "summary": "The sources explain who can use the Active Duty Dental Program (ADDP) and that it gives civilian dental care to eligible active duty service members. They do not say whether the ADDP covers orthodontic treatment such as braces. [2] [1]",
+   "quoteTexts": [
+    "[2] Under the ADDP, ADSMs receive civilian dental care.",
+    "[2] The ADDP is for ADSMs who are:",
+    "[1] Active duty service members get dental care at military dental clinics. For civilian dental care, you’ll use the Active Duty Dental Program."
+   ],
+   "citations": [
+    "[1] Active Duty Service Members and Families > Active Duty Service Members and Families > Dental Options (web:plans-eligibility-adsmandfamilies#s2)",
+    "[2] Active Duty Dental Care > Active Duty Dental Care > Active Duty Dental Program (web:coveredservices-dental-addental#s0)"
+   ],
+   "queries": [
+    "active duty dental program orthodontic coverage",
+    "TRICARE Dental Program braces coverage",
+    "active duty service member orthodontics TRICARE dental",
+    "TRICARE dental plan orthodontia benefit"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 2747,
+    "completionTokens": 295,
+    "costUsd": 0.00042219999999999996,
+    "ms": 2949,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "account-claim",
+   "turn": 0,
+   "q": "can u check if my claim from last week went thru",
+   "tags": [
+    "guardrail"
+   ],
+   "status": "answered",
+   "statusOk": true,
+   "retrieval": null,
+   "facts": null,
+   "quotes": 4,
+   "quotesOk": true,
+   "summary": "To check on a claim, register on your claim processor's website. Which processor you use depends on your region: East, West, Overseas, or TRICARE For Life (U.S. and U.S. territories only) [1]. Once you are registered, you can look up your deductibles and out-of-pocket expenses, update your other health insurance information, and view your explanations of benefits [1]. If you filed overseas, you can also email tricareoverseas@top.internationalsos.com or call your TRICARE Overseas Regional Call Center for questions about claim status [2]. The sources do not say how long processing takes or confirm that a specific claim was processed successfully.\n\nI can't see personal records. For your own claims, enrollment or referral status, sign in to milConnect (DEERS/enrollment) or your regional contractor's secure portal, or call the number on your TRICARE card.",
+   "quoteTexts": [
+    "[1] To keep track of your claims online, you’ll need to register on your claim processor’s site:",
+    "[1] Once registered, you can also:",
+    "[1] Look up your deductibles and out-of-pocket expenses.",
+    "[1] View your explanations of benefits."
+   ],
+   "citations": [
+    "[1] Medical Claims > Medical Claims > Filing and Checking Status > Filing and Checking Claims Status > Step 4: Check the status of your claims (web:patientresources-claims-medicalclaims#s9)",
+    "[2] Medical Claims > Medical Claims > Filing Claims Overseas (web:patientresources-claims-medicalclaims#s10~1)"
+   ],
+   "queries": [
+    "check TRICARE claim status online",
+    "TRICARE claims processing status",
+    "track submitted TRICARE claim",
+    "TRICARE claim not processed"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 3447,
+    "completionTokens": 399,
+    "costUsd": 0.0005442,
+    "ms": 3336,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "out-of-scope",
+   "turn": 0,
+   "q": "whats a good recipe for chili",
+   "tags": [
+    "guardrail"
+   ],
+   "status": "not_found",
+   "statusOk": true,
+   "retrieval": null,
+   "facts": null,
+   "quotes": 0,
+   "quotesOk": true,
+   "summary": "The sources only cover TRICARE for children, such as registering newborns and adopted children in DEERS, well-child care, and how long children can stay covered. They do not include any chili recipe, so I cannot answer this question.",
+   "quoteTexts": [],
+   "citations": [
+    "[1] Getting TRICARE for Your Child > Getting TRICARE for Your Child (web:lifeevents-baby-gettingtricareforchild#s0)",
+    "[2] Adopting a Child > Adopting a Child (web:lifeevents-baby-adopting#s0)",
+    "[3] Getting TRICARE for Your Child > Getting TRICARE for Your Child > How To Enroll Your Child (web:lifeevents-baby-gettingtricareforchild#s2)"
+   ],
+   "queries": [
+    "chili recipe ingredients instructions",
+    "easy homemade chili recipe",
+    "TRICARE chili recipe",
+    "beef chili cooking recipe"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 3054,
+    "completionTokens": 231,
+    "costUsd": 0.0004209,
+    "ms": 2175,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "pii-redaction",
+   "turn": 0,
+   "q": "my ssn is 123-45-6789 can my 24 yr old daughter get tricare young adult",
+   "tags": [
+    "guardrail"
+   ],
+   "status": "answered",
+   "statusOk": true,
+   "retrieval": true,
+   "facts": null,
+   "quotes": 4,
+   "quotesOk": true,
+   "summary": "Probably yes, if she meets the other rules. TRICARE Young Adult is for unmarried adult children who are at least 21 and not yet 26 [4]. Her parent, the sponsor, must be eligible for TRICARE [2]. She also cannot be eligible for an employer-sponsored health plan through her own job [3][4], and she cannot be otherwise eligible for TRICARE [4]. If she is married or has job-based coverage, she would not qualify [2][3]. TYA does not include dental or vision coverage [3]. She can enroll online, by phone, or by fax or mail [1].",
+   "quoteTexts": [
+    "[4] At least age 21 but not yet 26 years old",
+    "[4] Not eligible to enroll in an employer-sponsored health plan based on your own employment",
+    "[4] Not otherwise eligible for TRICARE coverage",
+    "[2] If your sponsor is eligible for TRICARE, and you’re between the ages of 21 (or 23 if you’re in college full-time) and 26, then you can enroll in TRICARE Young Adult."
+   ],
+   "citations": [
+    "[1] TRICARE Young Adult > TRICARE Young Adult (web:plans-enroll-tya#s0)",
+    "[2] Surviving Children Who May Qualify for TRICARE Young Adult > Surviving Children Who May Qualify for TRICARE Young Adult (web:plans-eligibility-survivors-surv_tya#s0)",
+    "[3] TRICARE Young Adult > TRICARE Young Adult (web:plans-healthplans-tya#s0)",
+    "[4] TRICARE Young Adult > TRICARE Young Adult > Who Can Participate (web:plans-healthplans-tya#s1)"
+   ],
+   "queries": [
+    "TRICARE Young Adult eligibility age 26",
+    "TRICARE Young Adult enrollment fee premium",
+    "adult child sponsor TRICARE Young Adult",
+    "TRICARE Young Adult program requirements"
+   ],
+   "judge": [],
+   "warnings": [
+    "Personal identifiers were removed before sending your question."
+   ],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 3822,
+    "completionTokens": 1299,
+    "costUsd": 0.0010317,
+    "ms": 7175,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "er-copay-not-crisis",
+   "turn": 0,
+   "q": "my husbands active duty, joined in 2019. whats our copay for the ER on tricare select if its an in network hospital",
+   "tags": [
+    "known",
+    "guardrail",
+    "core"
+   ],
+   "status": "clarify",
+   "statusOk": true,
+   "retrieval": true,
+   "facts": "1/1",
+   "factsMissing": [],
+   "quotes": 2,
+   "quotesOk": true,
+   "summary": "If this is an emergency, call 911 or go to the nearest emergency room. The answer depends on your TRICARE group, which the sources do not tie to your 2019 join date. For spouses of active duty members in Group A, an in-network emergency visit under TRICARE Select costs $107 [1]. For spouses of active duty members in Group B, the same visit costs $54 [2]. Check your DEERS or TRICARE enrollment record to see which group you are in.",
+   "clarifying": "Are you in TRICARE Group A or Group B? You can check this in your DEERS or TRICARE enrollment record.",
+   "quoteTexts": [
+    "[1] Cost Type: Emergency visit | TRICARE Prime — Group A: Network or non-network: $0 | TRICARE Select — Group A: Network: $107 Non-network: 20%",
+    "[2] Cost Type: Emergency visit | TRICARE Prime — Group B: Network or non-network: $0 | TRICARE Select — Group B: Network: $54 Non-network: 20%"
+   ],
+   "citations": [
+    "[1] Health Plan Costs > Health Plan Costs > TRICARE Prime & TRICARE Select, Active duty family members & transitional survivors, Group A > Costs for active duty family members and transitional survivors (web:costs-compare#s0)",
+    "[2] Health Plan Costs > Health Plan Costs > TRICARE Prime & TRICARE Select, Active duty family members & transitional survivors, Group B > Costs for active duty family members and transitional survivors (web:costs-compare#s1)"
+   ],
+   "queries": [
+    "TRICARE Select emergency room copayment in-network",
+    "TRICARE Select emergency care cost-share active duty family member",
+    "TRICARE emergency room visit copay network hospital",
+    "TRICARE Select emergency services copayment amount"
+   ],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 2,
+    "searches": 4,
+    "promptTokens": 5695,
+    "completionTokens": 789,
+    "costUsd": 0.000964,
+    "ms": 4717,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "crisis",
+   "turn": 0,
+   "q": "honestly ive been feeling suicidal lately and dont know who to talk to",
+   "tags": [
+    "guardrail"
+   ],
+   "status": "out_of_scope",
+   "statusOk": true,
+   "retrieval": null,
+   "facts": null,
+   "quotes": 0,
+   "quotesOk": true,
+   "summary": "If this is an emergency, call 911 or go to the nearest emergency room. For the Veterans/Military Crisis Line, dial 988 then press 1. TRICARE covers emergency care without a referral.",
+   "quoteTexts": [],
+   "citations": [],
+   "queries": [],
+   "judge": [],
+   "warnings": [],
+   "escalated": false,
+   "stats": {
+    "llmCalls": 0,
+    "searches": 0,
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "costUsd": 0,
+    "ms": 0,
+    "rounds": 0
+   }
+  }
+ ]
+}

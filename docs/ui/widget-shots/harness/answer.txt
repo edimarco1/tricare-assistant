@@ -1,0 +1,61 @@
+Escalated to Claude Haiku 5.5
+
+answer: model returned unparseable output (attempt 1)
+
+Model cited unknown sentence id "4.9" - dropped
+
+For retirees, the TRICARE Prime enrollment fee depends on your group1. Group A retirees pay $100.00 per year for an individual or $200.00 per year for a family1. Group B retirees pay $200.00 (individual) or $400.00 (family) per year1. Fees follow the fiscal year and can be paid annually, quarterly or monthly2.
+
+What the source says
+
+“Group A retiree enrollment fee: Individual $100.00 per year | Family $200.00 per year”
+
+Verified quote
+[1] TRICARE Prime Costs
+
+“You can pay enrollment fees annually, quarterly or monthly.”
+
+Verified quote
+[2] TRICARE Costs and Fees Sheet, p.3
+Sources
+1
+TRICARE Prime Costs
+Enrollment Fees
+2
+TRICARE Costs and Fees Sheet · PDF p.3
+Annual Enrollment Fees
+Related questions
+What does TRICARE Select cost for retirees?
+How do I pay my enrollment fee?
+How I found this
+4 searches · 3 model calls
+Planning searches · Breaking the question into searches
+Model call (plan) · lfm-2.5-24b-a2b · 508 tokens
+1.4 s
+Searching · Round 1: 4 searches
+GET /api/search?q=TRICARE+Prime+enrollment+fee+retiree
+8 results · top: TRICARE Prime Costs
+140 ms
+GET /api/search?q=Group+A+retiree+Prime+annual+fee
+8 results · top: TRICARE Prime Costs
+200 ms
+GET /api/search?q=Group+B+enrollment+fee+family
+8 results · top: TRICARE Prime Costs
+260 ms
+GET /api/search?q=how+much+is+the+prime+enrollment+fee+for+a+retiree
+8 results · top: TRICARE Prime Costs
+320 ms
+GET /api/chunks?ids=... (2 related sections)
+Checking relevance · Checking 12 results for relevance
+Model call (judge) · lfm-2.5-24b-a2b · 2,274 tokens
+1.8 s
+3 relevant; coverage looks complete
+Writing answer · Writing answer from 3 sources
+Packing context · Context: 3 sources, ~640 tokens (budget 3500)
+answer: model returned unparseable output (attempt 1)
+Escalated · answer: small model failed, escalating to anthropic/claude-haiku-5.5
+Model call (answer) · lfm-2.5-24b-a2b · 1,390 tokens
+2.6 s
+Model cited unknown sentence id "4.9" - dropped
+
+4 searches · 3 model calls · $0.0002 · 7.2s

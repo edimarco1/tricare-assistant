@@ -1,0 +1,73 @@
+{
+  "2027_Costs_Fees.pdf": {
+    "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/FactSheets/2027_Costs_Fees.pdf",
+    "tries": [
+      {
+        "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/Misc/2027_Costs_Fees.pdf",
+        "status": 404,
+        "contentType": ""
+      },
+      {
+        "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/FactSheets/2027_Costs_Fees.pdf",
+        "status": 200,
+        "contentType": "application/pdf"
+      }
+    ],
+    "checkedAt": "2026-12-09T19:29:43+00:00"
+  },
+  "ADDP_HB.pdf": {
+    "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/Handbooks/ADDP_HB.pdf",
+    "tries": [
+      {
+        "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/Handbooks/ADDP_HB.pdf",
+        "status": 200,
+        "contentType": "application/pdf"
+      }
+    ],
+    "checkedAt": "2026-12-09T19:29:45+00:00"
+  },
+  "Enrolling_FS.pdf": {
+    "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/FactSheets/Enrolling_FS.pdf",
+    "tries": [
+      {
+        "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/FactSheets/Enrolling_FS.pdf",
+        "status": 200,
+        "contentType": "application/pdf"
+      }
+    ],
+    "checkedAt": "2026-12-09T19:29:48+00:00"
+  },
+  "NGR_HB.pdf": {
+    "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/Handbooks/NGR_HB.pdf",
+    "tries": [
+      {
+        "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/Handbooks/NGR_HB.pdf",
+        "status": 200,
+        "contentType": "application/pdf"
+      }
+    ],
+    "checkedAt": "2026-12-09T19:29:50+00:00"
+  },
+  "Pharmacy_HB.pdf": {
+    "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/Handbooks/Pharmacy_HB.pdf",
+    "tries": [
+      {
+        "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/Handbooks/Pharmacy_HB.pdf",
+        "status": 200,
+        "contentType": "application/pdf"
+      }
+    ],
+    "checkedAt": "2026-12-09T19:29:53+00:00"
+  },
+  "QLEs_FS.pdf": {
+    "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/FactSheets/QLEs_FS.pdf",
+    "tries": [
+      {
+        "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/FactSheets/QLEs_FS.pdf",
+        "status": 200,
+        "contentType": "application/pdf"
+      }
+    ],
+    "checkedAt": "2026-12-09T19:29:57+00:00"
+  }
+}

@@ -1,0 +1,19 @@
+:root { color-scheme: light; }
+body { margin: 0; font: 16px/24px "Arial Narrow", Arial, sans-serif; color: #545456; background: #f6f6f6; }
+header { background: #14377d; color: #fff; padding: 14px 24px; }
+h1 { margin: 0; font-size: 22px; font-weight: 700; }
+.pill { display: inline-block; margin-left: 6px; padding: 0 7px; border: 1px solid rgba(255,255,255,.5); border-radius: 3px; font-size: 12px; line-height: 18px; font-weight: 400; vertical-align: middle; }
+main { max-width: 640px; margin: 24px auto; padding: 24px; background: #fff; border: 1px solid #e1e1e1; border-radius: 6px; box-shadow: 2px 2px 20px rgba(0,0,0,.12); }
+.field { margin: 0 0 20px; border: 0; padding: 0; }
+label, legend { display: block; margin-bottom: 6px; color: #1b1c1e; font-weight: 700; }
+label.radio { font-weight: 400; display: flex; gap: 8px; align-items: baseline; color: #545456; }
+input[type=password], input[type=text], select { width: 100%; box-sizing: border-box; height: 40px; padding: 0 10px; border: 1px solid #ccc; border-radius: 6px; font: inherit; color: #1b1c1e; background: #fff; }
+input[type=range] { width: 200px; accent-color: #14377d; }
+.help { margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #696969; }
+.actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.btn { padding: 8px 20px; border: 0; border-radius: 5px; background: #14377d; color: #fff; font: inherit; cursor: pointer; }
+.btn:hover { background: #006bb6; }
+.btn.secondary { background: #fff; color: #14377d; border: 1px solid #14377d; }
+.btn.secondary:hover { background: #e4f5fc; }
+:focus-visible { outline: 3px solid #14377d; outline-offset: 2px; }
+#status { color: #1f7a4d; }

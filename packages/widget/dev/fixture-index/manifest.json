@@ -1,0 +1,6 @@
+{"version":"fixture-1","builtAt":"2026-12-09T00:00:00.000Z","docCount":4,"chunkCount":4,
+ "sources":[
+  {"id":"web:costs-prime","title":"TRICARE Prime Costs (fixture)","url":"https://www.tricare.mil/Costs/HealthPlanCosts/PrimeOptions","kind":"page","fetchedAt":"2026-12-09"},
+  {"id":"pdf:costs-fees","title":"TRICARE Costs and Fees Sheet (fixture)","url":"https://www.tricare.mil/-/media/Files/TRICARE/Publications/Misc/Costs_Sheet.pdf","kind":"pdf","pubDate":"Jan 2027","fetchedAt":"2026-12-09"},
+  {"id":"web:pharmacy","title":"Pharmacy Costs (fixture)","url":"https://www.tricare.mil/CoveredServices/Pharmacy/Costs","kind":"page","fetchedAt":"2026-12-09"},
+  {"id":"web:plans-select","title":"TRICARE Select (fixture)","url":"https://www.tricare.mil/Plans/HealthPlans/TS","kind":"page","fetchedAt":"2026-12-09"}]}

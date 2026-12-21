@@ -1,0 +1,59 @@
+For a retiree family in Group B, the TRICARE Prime enrollment fee is $960 per year for a family12. A Group B individual pays $480 per year12. If you are in the TRICARE Prime Demo, your enrollment fees are waived for the first 12 months, and fees start after that1. The sources do not say the Prime Demo waiver applies to everyone, so check with your regional contractor if you think it applies to you13.
+
+What the source says
+
+“Costs for Retirees and Their Family Members in Group B | Cost Type: Enrollment fee (annual) | TRICARE Prime: Individual: $480 Family: $960 | TRICARE Select: Individual: $616.92 Family: $1,233.96”
+
+Verified quote
+[1] TRICARE Costs and Fees Sheet 2027, p.5
+
+“Cost Type: Enrollment fee (annual) | TRICARE Prime — Group B: Individual: $480 Family: $960 | TRICARE Select — Group B: Individual: $616.92 Family: $1,233.96”
+
+Verified quote
+[2] Health Plan Costs
+
+“Your enrollment fees are waived for the first 12 months, regardless of when you enroll.”
+
+Verified quote
+[1] TRICARE Costs and Fees Sheet 2027, p.5
+Sources
+1
+TRICARE Costs and Fees Sheet 2027 · PDF p.5
+Costs for Retirees and Their Family Members in Group B
+2
+Health Plan Costs
+Costs for retirees, their family members, survivors, and others
+3
+TRICARE Prime Enrollment Fees
+Related questions
+What is the TRICARE Select enrollment fee for a Group B retiree family?
+Who qualifies for a TRICARE Prime enrollment fee waiver?
+How I found this
+4 searches · 3 model calls
+Planning searches · Breaking the question into searches
+Model call (plan) · claude-haiku-5.5 · 741 tokens
+1.3 s
+Searching · Round 1: 4 searches
+GET /api/search?q=TRICARE+Prime+enrollment+fee+Group+B+2027
+8 results · top: TRICARE Costs and Fees Sheet 2027
+364 ms
+GET /api/search?q=TRICARE+retiree+family+Prime+enrollment+fees
+8 results · top: TRICARE Prime Enrollment Fees
+233 ms
+GET /api/search?q=Group+B+retiree+TRICARE+Prime+annual+fee
+8 results · top: TRICARE Costs and Fees Sheet 2027
+195 ms
+GET /api/search?q=TRICARE+Prime+enrollment+fee+2027+rates
+8 results · top: Health Plan Costs
+226 ms
+GET /api/chunks?ids=... (4 related sections)
+Checking relevance · Checking 12 results for relevance
+Model call (judge) · claude-haiku-5.5 · 3,322 tokens
+803 ms
+5 relevant; coverage looks complete
+Writing answer · Writing answer from 5 sources
+Packing context · Context: 5 sources, ~1847 tokens (budget 3500)
+Model call (answer) · claude-haiku-5.5 · 4,718 tokens
+2.7 s
+
+4 searches · 3 model calls · $0.0012 · 5.5s

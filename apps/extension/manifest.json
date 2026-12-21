@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "TRICARE Assistant (prototype)",
+  "short_name": "TRICARE Assistant",
+  "version": "0.1.0",
+  "description": "Prototype assistant for tricare.mil that answers with verbatim quotes and links from tricare.mil pages and TRICARE publications. Uses OpenRouter or Amazon Bedrock.",
+  "icons": { "48": "icons/icon-48.svg", "96": "icons/icon-96.svg" },
+  "background": { "scripts": ["background.js"] },
+  "content_scripts": [
+    { "matches": ["*://*.tricare.mil/*"], "js": ["content.js"], "run_at": "document_idle" }
+  ],
+  "host_permissions": [
+    "*://*.tricare.mil/*", "https://openrouter.ai/*",
+    "https://bedrock-runtime.us-east-1.amazonaws.com/*", "https://bedrock-runtime.us-east-2.amazonaws.com/*",
+    "https://bedrock-runtime.us-west-2.amazonaws.com/*",
+    "https://bedrock-runtime.us-gov-west-1.amazonaws.com/*", "https://bedrock-runtime.us-gov-east-1.amazonaws.com/*"
+  ],
+  "permissions": ["storage"],
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tricare-assistant-prototype@example.local",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": { "required": ["searchTerms"] }
+    }
+  }
+}

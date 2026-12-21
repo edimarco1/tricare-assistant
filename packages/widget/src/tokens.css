@@ -1,0 +1,71 @@
+/*
+ * TRICARE-native design tokens for the assistant widget.
+ * Values come from docs/ui/computed-styles.json (captured by
+ * tools/ui-capture/capture.ts from tricare.mil home, /Plans/HealthPlans/Prime,
+ * /Costs/HealthPlanCosts and /CoveredServices/Pharmacy, 2026-12-09).
+ * See docs/ui/STYLE_NOTES.md for the reasoning.
+ */
+:host {
+  /* ---- Colour ---- */
+  --tri-color-primary: #14377d;        /* rgb(20,55,125): a.button, button.findLogin, input#headerSearchButton bg; h1 colour */
+  --tri-color-primary-dark: #3d4d69;   /* rgb(61,77,105): content link :hover colour (darkest brand-blue state on the site) */
+  --tri-color-secondary: #006bb6;      /* rgb(0,107,182): nav.mainNav bg; #headerSearchButton :hover bg; h3 colour */
+  --tri-color-accent: #bc243d;         /* rgb(188,36,61): content h2 colour ("Who Can Participate"). Site has no gold/yellow */
+  --tri-color-accent-alt: #c0560f;     /* rgb(192,86,15): a.TouchPointLink "Give Feedback" tab, "Overseas" CTA */
+  --tri-color-text: #545456;           /* rgb(84,84,86): body colour */
+  --tri-color-text-strong: #1b1c1e;    /* rgb(27,28,30): nav.mainNav colour, side-nav labels */
+  --tri-color-muted: #696969;          /* rgb(105,105,105): secondary text in content pages ("Last Updated") */
+  --tri-color-bg: #ffffff;             /* rgb(255,255,255): div.inner header bg, page/footer background */
+  --tri-color-surface: #e4f5fc;        /* rgb(228,245,252): div.notificationPanel / "Your Contacts" panel bg */
+  --tri-color-border: #cccccc;         /* rgb(204,204,204): input#headerSearchValue border */
+  --tri-color-border-subtle: #e1e1e1;  /* rgb(225,225,225): side-nav / panel borders on content pages */
+  --tri-color-link: #14377d;           /* rgb(20,55,125): main p/li a colour, underlined */
+  --tri-color-link-hover: #3d4d69;     /* rgb(61,77,105): same link on :hover (underline removed) */
+  --tri-color-focus: #14377d;          /* rgb(20,55,125): h1.logo a :focus-visible outline 3px; other elements use UA default */
+  --tri-color-danger: #b31312;         /* rgb(179,19,18): a.skipNav bg / search validation text */
+
+  /* ---- Typography ---- */
+  --tri-font-family: archivo_narrow, "Arial Narrow", Arial, sans-serif;          /* body font-family (site @font-face) */
+  --tri-font-family-bold: archivo_narrowBold, "Arial Narrow", Arial, sans-serif; /* h1-h4, nav a; site uses a separate family at weight 400 */
+  --tri-font-weight-bold: 400;         /* headings are bold via the archivo_narrowBold face, computed weight 400 */
+  --tri-font-size-base: 16px;          /* body font-size */
+  --tri-line-height-base: 24px;        /* body line-height */
+  --tri-font-size-h1: 28px;            /* content h1 */
+  --tri-font-size-h2: 24px;            /* content h2 */
+  --tri-font-size-h3: 21px;            /* content h3 */
+
+  /* ---- Shape & depth ---- */
+  --tri-radius: 5px;                   /* a.button, button.findLogin border-radius */
+  --tri-radius-input: 6px;             /* input#headerSearchValue (6px 0 0 6px) / search button (0 6px 6px 0) */
+  --tri-radius-panel: 6px;             /* div.iconPanel, div.panel (left corners) */
+  --tri-shadow: 2px 2px 20px 0 rgba(0, 0, 0, 0.35);  /* div.panel (home news cards) box-shadow */
+  --tri-shadow-strong: 0 0 20px 0 rgba(0, 0, 0, 0.5); /* div.iconPanel (Find a Doctor tiles) box-shadow */
+
+  /* ---- Header (widget title bar) ---- */
+  --tri-header-bg: #14377d;            /* matches primary CTA panels (Find a Doctor sidebar buttons, news card titles) */
+  --tri-header-fg: #ffffff;            /* white text on a.button / nav links */
+  --tri-header-bg-alt: #006bb6;        /* nav.mainNav bg, if a lighter bar is preferred */
+
+  /* ---- Buttons ---- */
+  --tri-button-bg: #14377d;            /* a.button background-color */
+  --tri-button-fg: #ffffff;            /* a.button color */
+  --tri-button-hover-bg: #006bb6;      /* input#headerSearchButton :hover background-color */
+  --tri-button-padding: 8px 20px;      /* a.button padding */
+  --tri-button-text-transform: none;   /* a.button text-transform */
+
+  /* ---- Inputs ---- */
+  --tri-input-border: 1px solid #cccccc; /* input#headerSearchValue border */
+  --tri-input-height: 30px;              /* input#headerSearchValue height (use >=40px in widget for touch) */
+
+  /* ---- Placement: avoid existing fixed elements ----
+   * button#myBtn.backToTopBTN: fixed, 60x60, bottom:40px, right:144px @1440 / right:39px @390, z-index 99 (shows after scroll)
+   * div#TouchPointHolderB ("Give Feedback" tab): fixed, right:0, 43x155, vertically centred, z-index 2000000000 (content pages, not home)
+   * Highest other z-index: ul.LV2.subMenu 10001 (mega-menu)
+   */
+  --tri-offset-right: 24px;            /* desktop: launcher (right 24-84px) clears back-to-top (right 144-204px) */
+  --tri-offset-bottom: 24px;
+  --tri-offset-right-mobile: 16px;
+  --tri-offset-bottom-mobile: 112px;   /* <=480px: stack above back-to-top (bottom 40 + 60 height + 12 gap) */
+  --tri-panel-offset-right: 56px;      /* open panel clears the 43px "Give Feedback" tab on the right edge */
+  --tri-z-index: 10002;                /* above mega-menu (10001), below TouchPoint feedback tab */
+}

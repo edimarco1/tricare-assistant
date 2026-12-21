@@ -1,0 +1,18 @@
+{
+ "installed": "tricare-assistant-prototype@example.local",
+ "widget_injected": true,
+ "no_key_card": true,
+ "options_tab_opened": true,
+ "answered": true,
+ "host_waits": 0,
+ "seconds": 8.4,
+ "model": "default",
+ "ff_idle_ms": "30000",
+ "answer_excerpt": "For a retiree family in Group B, the TRICARE Prime enrollment fee is $960 per year12. If you are enrolled in the TRICARE Prime Demo, your enrollment fees are waived for the first 12 months, but you pay them after the first year1. Group B does not get the Group A fee waiver3.What the source says\u201cCosts for Retirees and Their Family Members in Group B | Cost Type: Enrollment fee (annual) | TRICARE Prime: Individual: $480 Family: $960 | TRICARE Select: Individual: $616.92 Family: $1,233.96\u201dVerified quote[1] TRICARE Costs and Fees Sheet 2027, p.5\u201cAre you enrolled in the TRICARE Prime Demo?\u201dVerified quote[1] TRICARE Costs and Fees Sheet 2027, p.5\u201cYour enrollment fees are waived for the first 12 months, regardless of when you enroll.\u201dVerified quote[1] TRICARE Costs and Fees Sheet 2027, p.5\u201cThe fee waiver doesn\u2019t apply to Group B.\u201dVerified quote[3] TRICARE Prime Enrollment FeesSources1TRICARE Co",
+ "trace_hidden_by_default": true,
+ "follow_ups": [
+  "Am I in the TRICARE Prime Demo, and how do I check?",
+  "What is the individual Prime enrollment fee in Group B?"
+ ],
+ "trace_shown_in_debug": true
+}

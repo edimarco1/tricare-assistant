@@ -1,0 +1,377 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+  <title>TRICARE Assistant prototype: architecture, data flow and what is mocked</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d4d69"/></marker>
+    <marker id="arO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0560f"/></marker>
+    <style>
+      .h1{font-size:26px;font-weight:700;fill:#14377d}
+      .h2{font-size:16px;font-weight:700;fill:#14377d;letter-spacing:.5px}
+      .t{fill:#1b1c1e}
+      .s{font-size:11.5px;fill:#545456}
+      .b{font-weight:700}
+      .mono{font-family:Consolas, Menlo, monospace;font-size:11px;fill:#3d4d69}
+      .box{fill:#fff;stroke:#14377d;stroke-width:1.5}
+      .mock{fill:#fff7f0;stroke:#c0560f;stroke-width:1.6;stroke-dasharray:6 4}
+      .llm{fill:#e4f5fc;stroke:#006bb6;stroke-width:1.5}
+      .code{fill:#f3f5f9;stroke:#14377d;stroke-width:1.2}
+      .lane{fill:#fbfcfe;stroke:#d6dbe6;stroke-width:1}
+      .ln{stroke:#3d4d69;stroke-width:1.5;fill:none}
+      .lnO{stroke:#c0560f;stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+      .tag{font-size:10px;font-weight:700;fill:#c0560f}
+      .tagb{font-size:10px;font-weight:700;fill:#006bb6}
+      .num{font-size:12px;font-weight:700;fill:#fff}
+    </style>
+  </defs>
+  <rect width="1600" height="1240" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="40" y="48" class="h1">TRICARE Assistant: prototype architecture</text>
+  <text x="40" y="72" class="s" style="font-size:13px">A grounded RAG chatbot delivered as a Firefox extension on tricare.mil. Every orange dashed box is a stand-in for a</text>
+  <text x="40" y="88" class="s" style="font-size:13px">production component behind the same interface: swap the implementation, keep the contract.</text>
+  <!-- legend -->
+  <g transform="translate(1100,22)">
+    <rect x="0" y="0" width="22" height="14" class="box"/><text x="30" y="11" class="s">Production-shaped (keep as is)</text>
+    <rect x="0" y="22" width="22" height="14" class="mock"/><text x="30" y="33" class="s">Mock / approximation (swap for production)</text>
+    <rect x="305" y="0" width="22" height="14" class="llm"/><text x="335" y="11" class="s">LLM call (OpenRouter)</text>
+    <rect x="305" y="22" width="22" height="14" class="code"/><text x="335" y="33" class="s">Deterministic code</text>
+  </g>
+
+  <!-- ================= LANE 1: OFFLINE INGEST ================= -->
+  <rect x="24" y="96" width="1552" height="268" rx="8" class="lane"/>
+  <text x="44" y="122" class="h2">① BUILD TIME: INGEST &amp; INDEX</text>
+  <text x="330" y="122" class="s">runs once per content change · tools/* · output: data/index/ (bundled into the extension)</text>
+
+  <!-- sources -->
+  <rect x="44" y="140" width="210" height="88" rx="6" class="mock"/>
+  <text x="56" y="160" class="t b">tricare.mil pages</text>
+  <text x="56" y="178" class="s">sitemap → focused subset, 1 req/s,</text>
+  <text x="56" y="193" class="s">robots.txt respected, raw HTML cached</text>
+  <text x="56" y="212" class="mono">tools/scrape-web</text>
+  <text x="168" y="160" class="tag">MOCK</text>
+  <text x="56" y="244" class="s"><tspan class="b" style="fill:#c0560f">Prod:</tspan> Sitecore publish:end hook /</text>
+  <text x="56" y="258" class="s">ContentSearch computed field</text>
+
+  <rect x="44" y="270" width="210" height="80" rx="6" class="mock"/>
+  <text x="56" y="290" class="t b">TRICARE publications (PDF)</text>
+  <text x="56" y="307" class="s">PyMuPDF spans → headings by font</text>
+  <text x="56" y="322" class="s">stats; find_tables() → labeled rows</text>
+  <text x="56" y="340" class="mono">tools/ingest-pdf</text>
+
+  <!-- normalize -->
+  <rect x="300" y="160" width="220" height="150" rx="6" class="box"/>
+  <text x="312" y="182" class="t b">NormalizedDoc (one schema)</text>
+  <text x="312" y="202" class="s">doc → sections (headingPath, page)</text>
+  <text x="312" y="218" class="s">→ sentences with STABLE ids</text>
+  <text x="312" y="236" class="mono">web:costs-…#s3.4</text>
+  <text x="312" y="254" class="s">tables → one self-contained row:</text>
+  <text x="312" y="270" class="mono">Enrollment fee | Prime: $480…</text>
+  <text x="312" y="298" class="mono">docs/SCHEMA.md</text>
+
+  <!-- chunk/tag -->
+  <rect x="566" y="160" width="200" height="150" rx="6" class="code"/>
+  <text x="578" y="182" class="t b">Chunk + tag</text>
+  <text x="578" y="202" class="s">section-based chunks, ≤ ~450 tok,</text>
+  <text x="578" y="218" class="s">split on sentence boundaries</text>
+  <text x="578" y="240" class="s">taxonomy tags (regex):</text>
+  <text x="578" y="256" class="mono">plan:prime bene:retiree</text>
+  <text x="578" y="271" class="mono">group:b topic:pharmacy</text>
+  <text x="578" y="298" class="s"><tspan class="b" style="fill:#c0560f">Prod:</tspan> Sitecore taxonomy fields</text>
+
+  <!-- embed -->
+  <rect x="812" y="160" width="220" height="150" rx="6" class="mock"/>
+  <text x="824" y="182" class="t b">Embed + link</text>
+  <text x="980" y="182" class="tag">APPROX</text>
+  <text x="824" y="202" class="s">bge-small-en-v1.5 (384-d) local via</text>
+  <text x="824" y="218" class="s">transformers.js, int8 quantized</text>
+  <text x="824" y="240" class="s">cross-doc neighbors (cos &gt; 0.78)</text>
+  <text x="824" y="256" class="s">web section ⇄ handbook para</text>
+  <text x="824" y="274" class="s">measured: ~0 gain at this size, so</text>
+  <text x="824" y="288" class="s">extension: BM25 + neighbors</text>
+  <text x="824" y="302" class="s"><tspan class="b" style="fill:#c0560f">Prod:</tspan> Titan/Cohere in Bedrock KB</text>
+
+  <!-- index -->
+  <rect x="1078" y="160" width="230" height="150" rx="6" class="mock"/>
+  <text x="1090" y="182" class="t b">Index artifacts</text>
+  <text x="1250" y="182" class="tag">MOCK</text>
+  <text x="1090" y="202" class="mono">chunks.json  manifest.json</text>
+  <text x="1090" y="218" class="mono">vectors.i8.bin</text>
+  <text x="1090" y="240" class="s" id="idxstats">219 docs → 1,256 chunks (1.7 MB)</text>
+  <text x="1090" y="258" class="s">manifest.version scopes the cache</text>
+  <text x="1090" y="282" class="s"><tspan class="b" style="fill:#c0560f">Prod:</tspan> Solr / OpenSearch /</text>
+  <text x="1090" y="298" class="s">Bedrock Knowledge Base</text>
+
+  <rect x="1354" y="160" width="200" height="150" rx="6" class="box"/>
+  <text x="1366" y="182" class="t b">Scaling to 100s of PDFs</text>
+  <text x="1366" y="202" class="s">managed plumbing (KB) +</text>
+  <text x="1366" y="218" class="s">thin custom pre-processor:</text>
+  <text x="1366" y="236" class="s">• sha256 incremental builds</text>
+  <text x="1366" y="252" class="s">• effectiveYear / superseded</text>
+  <text x="1366" y="268" class="s">• table QA gate, OCR path</text>
+  <text x="1366" y="284" class="s">• eval set in CI</text>
+  <text x="1366" y="300" class="mono">docs/PDF_AT_SCALE.md</text>
+
+  <path d="M254,184 L300,215" class="ln" marker-end="url(#ar)"/>
+  <path d="M254,310 L300,260" class="ln" marker-end="url(#ar)"/>
+  <path d="M520,235 L566,235" class="ln" marker-end="url(#ar)"/>
+  <path d="M766,235 L812,235" class="ln" marker-end="url(#ar)"/>
+  <path d="M1032,235 L1078,235" class="ln" marker-end="url(#ar)"/>
+  <path d="M1308,235 L1354,235" class="ln" marker-end="url(#ar)" stroke-dasharray="3 3"/>
+  <path d="M1193,310 L1193,420" class="lnO" marker-end="url(#arO)"/>
+  <text x="1200" y="345" class="s">bundled into extension</text>
+  <text x="1200" y="360" class="s">(prod: served by backend)</text>
+
+  <!-- ================= LANE 2: BROWSER / UI ================= -->
+  <rect x="24" y="380" width="1552" height="150" rx="8" class="lane"/>
+  <text x="44" y="406" class="h2">② BROWSER: WIDGET ON THE LIVE PAGE</text>
+
+  <rect x="44" y="420" width="300" height="96" rx="6" class="mock"/>
+  <text x="56" y="440" class="t b">Firefox MV3 extension</text>
+  <text x="270" y="440" class="tag">DEMO ONLY</text>
+  <text x="56" y="458" class="s">content script on *.tricare.mil injects the</text>
+  <text x="56" y="474" class="s">widget; background page runs the pipeline</text>
+  <text x="56" y="494" class="s"><tspan class="b" style="fill:#c0560f">Prod:</tspan> one &lt;script&gt; in the Sitecore layout</text>
+  <text x="56" y="509" class="mono">apps/extension</text>
+
+  <rect x="384" y="420" width="420" height="96" rx="6" class="box"/>
+  <text x="396" y="440" class="t b">&lt;tricare-assistant&gt; Web Component</text>
+  <text x="396" y="458" class="s">framework-free, Shadow DOM (CSS isolated); tokens extracted</text>
+  <text x="396" y="474" class="s">from live styles (navy #14377d, archivo_narrow, 5px radius);</text>
+  <text x="396" y="490" class="s">WCAG dialog, Esc, aria-live; trace, verified quotes, chips</text>
+  <text x="396" y="508" class="mono">packages/widget</text>
+
+  <rect x="844" y="420" width="330" height="96" rx="6" class="mock"/>
+  <text x="856" y="440" class="t b">Transport interface</text>
+  <text x="1100" y="440" class="tag">SWAP</text>
+  <text x="856" y="458" class="s">RuntimePortTransport → extension background</text>
+  <text x="856" y="474" class="s">InPageTransport → tests / dev harness</text>
+  <text x="856" y="494" class="s"><tspan class="b" style="fill:#c0560f">Prod:</tspan> HttpTransport → POST /api/assistant/ask</text>
+  <text x="856" y="509" class="s">(server-sent events stream of PipelineEvents)</text>
+
+  <rect x="1214" y="420" width="340" height="96" rx="6" class="mock"/>
+  <text x="1226" y="440" class="t b">LLM access</text>
+  <text x="1480" y="440" class="tag">DEMO ONLY</text>
+  <text x="1226" y="458" class="s">OpenRouter key in extension storage (capped $5 key)</text>
+  <text x="1226" y="474" class="s"><tspan class="b" style="fill:#c0560f">Prod:</tspan> server-side gateway: key, per-IP/session</text>
+  <text x="1226" y="490" class="s">rate limits, $ cap → fall back to plain site search,</text>
+  <text x="1226" y="506" class="s">shared semantic cache, logging without PII</text>
+
+  <path d="M344,468 L384,468" class="ln" marker-end="url(#ar)"/>
+  <path d="M804,468 L844,468" class="ln" marker-end="url(#ar)"/>
+  <path d="M1009,516 L1009,560" class="ln" marker-end="url(#ar)"/>
+  <text x="1016" y="545" class="s">ask(question) → stream of events → Answer</text>
+
+  <!-- ================= LANE 3: PIPELINE ================= -->
+  <rect x="24" y="560" width="1552" height="330" rx="8" class="lane"/>
+  <text x="44" y="586" class="h2">③ PER QUESTION: CODE-ORCHESTRATED RETRIEVAL PIPELINE</text>
+  <text x="560" y="586" class="s">packages/core/src/pipeline.ts · the code guarantees multiple searches; each LLM call is one narrow JSON task</text>
+
+  <!-- steps -->
+  <g>
+    <rect x="44" y="606" width="150" height="112" rx="6" class="code"/>
+    <circle cx="62" cy="624" r="11" fill="#14377d"/><text x="58" y="628" class="num">0</text>
+    <text x="80" y="628" class="t b">Guardrails</text>
+    <text x="54" y="648" class="s">redact SSN/DoD ID</text>
+    <text x="54" y="663" class="s">crisis → 911/988 stop</text>
+    <text x="54" y="678" class="s">"my claim…" → portal</text>
+    <text x="54" y="693" class="s">redirect (no LLM)</text>
+    <text x="54" y="710" class="tagb">0 LLM calls</text>
+
+    <rect x="214" y="606" width="150" height="112" rx="6" class="mock"/>
+    <circle cx="232" cy="624" r="11" fill="#c0560f"/><text x="228" y="628" class="num">1</text>
+    <text x="250" y="628" class="t b">Answer cache</text>
+    <text x="224" y="648" class="s">normalized token set,</text>
+    <text x="224" y="663" class="s">Jaccard ≥ 0.85 = hit</text>
+    <text x="224" y="678" class="s">never across group/plan/yr</text>
+    <text x="224" y="693" class="s">Prod: semantic cache</text>
+    <text x="224" y="710" class="tagb">0 LLM calls on hit</text>
+
+    <rect x="384" y="606" width="170" height="112" rx="6" class="llm"/>
+    <circle cx="402" cy="624" r="11" fill="#006bb6"/><text x="398" y="628" class="num">2</text>
+    <text x="420" y="628" class="t b">Plan</text>
+    <text x="394" y="648" class="s">standalone rewrite (uses</text>
+    <text x="394" y="663" class="s">compact memory) + 3–4</text>
+    <text x="394" y="678" class="s">diverse queries in official</text>
+    <text x="394" y="693" class="s">TRICARE terms (JSON schema)</text>
+    <text x="394" y="710" class="tagb">LLM #1</text>
+
+    <rect x="574" y="606" width="200" height="112" rx="6" class="mock"/>
+    <circle cx="592" cy="624" r="11" fill="#c0560f"/><text x="588" y="628" class="num">3</text>
+    <text x="610" y="628" class="t b">Search ×N (parallel)</text>
+    <text x="584" y="648" class="mono">GET /api/search?q=…</text>
+    <text x="584" y="664" class="s">BM25 + tag boost (+ vectors)</text>
+    <text x="584" y="679" class="s">RRF fusion across queries</text>
+    <text x="584" y="694" class="s">+ precomputed neighbors</text>
+    <text x="584" y="710" class="tag">MockSearchApi, 120–350ms latency</text>
+
+    <rect x="794" y="606" width="190" height="112" rx="6" class="llm"/>
+    <circle cx="812" cy="624" r="11" fill="#006bb6"/><text x="808" y="628" class="num">4</text>
+    <text x="830" y="628" class="t b">Judge</text>
+    <text x="804" y="648" class="s">sees top 12 snippets →</text>
+    <text x="804" y="663" class="s">relevant ids + what's</text>
+    <text x="804" y="678" class="s">MISSING + follow-up</text>
+    <text x="804" y="693" class="s">queries (one call)</text>
+    <text x="804" y="710" class="tagb">LLM #2 (per round)</text>
+
+    <rect x="1004" y="606" width="170" height="112" rx="6" class="code"/>
+    <circle cx="1022" cy="624" r="11" fill="#14377d"/><text x="1018" y="628" class="num">5</text>
+    <text x="1040" y="628" class="t b">Pack context</text>
+    <text x="1014" y="648" class="s">relevance order, token</text>
+    <text x="1014" y="663" class="s">budget (3.5k), trims</text>
+    <text x="1014" y="678" class="s">low-rank first; sentences</text>
+    <text x="1014" y="693" class="s">get short ids "2.5"</text>
+    <text x="1014" y="710" class="tagb">0 LLM calls</text>
+
+    <rect x="1194" y="606" width="170" height="112" rx="6" class="llm"/>
+    <circle cx="1212" cy="624" r="11" fill="#006bb6"/><text x="1208" y="628" class="num">6</text>
+    <text x="1230" y="628" class="t b">Answer</text>
+    <text x="1204" y="648" class="s">status (answered /</text>
+    <text x="1204" y="663" class="s">clarify / not_found),</text>
+    <text x="1204" y="678" class="s">plain-language summary</text>
+    <text x="1204" y="693" class="s">with [n], quote IDs only</text>
+    <text x="1204" y="710" class="tagb">LLM #3</text>
+
+    <rect x="1384" y="606" width="170" height="112" rx="6" class="code"/>
+    <circle cx="1402" cy="624" r="11" fill="#14377d"/><text x="1398" y="628" class="num">7</text>
+    <text x="1420" y="628" class="t b">Render</text>
+    <text x="1394" y="648" class="s">ids → VERBATIM text</text>
+    <text x="1394" y="663" class="s">from index (✓ verified);</text>
+    <text x="1394" y="678" class="s">unknown ids dropped;</text>
+    <text x="1394" y="693" class="s">citations renumbered</text>
+    <text x="1394" y="710" class="tagb">0 LLM calls</text>
+  </g>
+  <path d="M194,662 L214,662" class="ln" marker-end="url(#ar)"/>
+  <path d="M364,662 L384,662" class="ln" marker-end="url(#ar)"/>
+  <path d="M554,662 L574,662" class="ln" marker-end="url(#ar)"/>
+  <path d="M774,662 L794,662" class="ln" marker-end="url(#ar)"/>
+  <path d="M984,662 L1004,662" class="ln" marker-end="url(#ar)"/>
+  <path d="M1174,662 L1194,662" class="ln" marker-end="url(#ar)"/>
+  <path d="M1364,662 L1384,662" class="ln" marker-end="url(#ar)"/>
+  <!-- loop -->
+  <path d="M889,718 C889,760 674,760 674,722" class="ln" marker-end="url(#ar)"/>
+  <text x="700" y="770" class="s b" style="fill:#006bb6">gaps found &amp; rounds left (max 2) → follow-up searches</text>
+
+  <!-- memory -->
+  <rect x="44" y="786" width="520" height="90" rx="6" class="box"/>
+  <text x="56" y="806" class="t b">Context management (ConversationMemory)</text>
+  <text x="56" y="825" class="s">KEEP per turn: question, standalone rewrite, short summary, cited chunk IDS (pointers)</text>
+  <text x="56" y="841" class="s">DROP: raw search/tool results, which live only inside the turn that produced them</text>
+  <text x="56" y="857" class="s">follow-ups re-fetch cited chunks by id (GET /api/chunks?ids=…); turns older than 3 collapse</text>
+  <text x="56" y="872" class="s">to "Earlier topics: …"; planner prompt capped at ~400 tokens of history</text>
+
+  <rect x="584" y="786" width="470" height="90" rx="6" class="box"/>
+  <text x="596" y="806" class="t b">Why "workflow, not agent"</text>
+  <text x="596" y="825" class="s">1–3B models stop after one search or malform tool calls in open loops, so the</text>
+  <text x="596" y="841" class="s">code runs the loop: ≥3 searches guaranteed, bounded rounds, a fallback at every step</text>
+  <text x="596" y="857" class="s">(judge empty → top hits). A failed small-model step auto-ESCALATES to a stronger</text>
+  <text x="596" y="872" class="s">model (tiered routing): 1–3 of 16 questions escalated on Liquid models.</text>
+
+  <rect x="1074" y="786" width="480" height="90" rx="6" class="box"/>
+  <text x="1086" y="806" class="t b">Why quote IDs instead of quoted text</text>
+  <text x="1086" y="825" class="s">Small models paraphrase when told to quote. The model picks sentence ids ("2.5");</text>
+  <text x="1086" y="841" class="s">code inserts the stored sentence, so quotes are verbatim by construction, and any</text>
+  <text x="1086" y="857" class="s">id not in the retrieved context is dropped and logged. Summary is the only free</text>
+  <text x="1086" y="872" class="s">text, with [n] tags tying every fact to a source.</text>
+
+  <!-- ================= LANE 4: RESULTS ================= -->
+  <rect x="24" y="906" width="1552" height="314" rx="8" class="lane"/>
+  <text x="44" y="932" class="h2">④ MEASURED (eval/run.ts, real LLM calls over the real index)</text>
+  <g id="results">
+  <text x="44" y="954" class="s">Same index, same 16 human-typed turns per config: known answers ($960, $14, 90 days, $792.96 vs $388.92, $3,000 → follow-up $4,538, 30 days, $54 ER), vague questions, guardrails</text>
+  <text x="44" y="969" class="s">(claim status, off-topic, SSN, ER-copay-is-not-a-crisis, crisis). Retrieval cited an expected source in 100% of answers. Cost &amp; latency measured; accuracy indicative (8 fact turns, 1 run each).</text>
+  <rect x="40" y="980" width="1010" height="21" fill="#14377d"/>
+  <text x="44" y="995" style="font-size:12px;font-weight:700;fill:#fff">#</text>
+  <text x="70" y="995" style="font-size:12px;font-weight:700;fill:#fff">Answer model</text>
+  <text x="300" y="995" style="font-size:12px;font-weight:700;fill:#fff">Filter</text>
+  <text x="380" y="995" style="font-size:12px;font-weight:700;fill:#fff">Reasoning</text>
+  <text x="470" y="995" style="font-size:12px;font-weight:700;fill:#fff">Facts</text>
+  <text x="540" y="995" style="font-size:12px;font-weight:700;fill:#fff">Status</text>
+  <text x="610" y="995" style="font-size:12px;font-weight:700;fill:#fff">Avg time</text>
+  <text x="690" y="995" style="font-size:12px;font-weight:700;fill:#fff">$/question</text>
+  <text x="800" y="995" style="font-size:12px;font-weight:700;fill:#fff">Escalated</text>
+  <rect x="40" y="1002" width="1010" height="21" fill="#e4f5fc"/>
+  <text x="44" y="1017" style="font-size:12px;fill:#1b1c1e;font-weight:700">1</text>
+  <text x="70" y="1017" style="font-size:12px;fill:#1b1c1e;font-weight:700">Claude Haiku 5.5 (default)</text>
+  <text x="300" y="1017" style="font-size:12px;fill:#1b1c1e;font-weight:700">judge ×2</text>
+  <text x="380" y="1017" style="font-size:12px;fill:#1b1c1e;font-weight:700">no</text>
+  <text x="470" y="1017" style="font-size:12px;fill:#1b1c1e;font-weight:700">100%</text>
+  <text x="540" y="1017" style="font-size:12px;fill:#1b1c1e;font-weight:700">100%</text>
+  <text x="610" y="1017" style="font-size:12px;fill:#1b1c1e;font-weight:700">7.5 s</text>
+  <text x="690" y="1017" style="font-size:12px;fill:#1b1c1e;font-weight:700">$0.00138</text>
+  <text x="800" y="1017" style="font-size:12px;fill:#1b1c1e;font-weight:700">—</text>
+  <rect x="40" y="1024" width="1010" height="21" fill="#f6f8fb"/>
+  <text x="44" y="1039" style="font-size:12px;fill:#1b1c1e">2</text>
+  <text x="70" y="1039" style="font-size:12px;fill:#1b1c1e">Claude Haiku 5.5</text>
+  <text x="300" y="1039" style="font-size:12px;fill:#1b1c1e">score</text>
+  <text x="380" y="1039" style="font-size:12px;fill:#1b1c1e">no</text>
+  <text x="470" y="1039" style="font-size:12px;fill:#1b1c1e">75%</text>
+  <text x="540" y="1039" style="font-size:12px;fill:#1b1c1e">94%</text>
+  <text x="610" y="1039" style="font-size:12px;fill:#1b1c1e">4.5 s</text>
+  <text x="690" y="1039" style="font-size:12px;fill:#1b1c1e">$0.00076</text>
+  <text x="800" y="1039" style="font-size:12px;fill:#1b1c1e">—</text>
+  <rect x="40" y="1046" width="1010" height="21" fill="#ffffff"/>
+  <text x="44" y="1061" style="font-size:12px;fill:#1b1c1e">5</text>
+  <text x="70" y="1061" style="font-size:12px;fill:#1b1c1e">Mistral Nemo</text>
+  <text x="300" y="1061" style="font-size:12px;fill:#1b1c1e">score</text>
+  <text x="380" y="1061" style="font-size:12px;fill:#1b1c1e">no</text>
+  <text x="470" y="1061" style="font-size:12px;fill:#1b1c1e">75%</text>
+  <text x="540" y="1061" style="font-size:12px;fill:#1b1c1e">100%</text>
+  <text x="610" y="1061" style="font-size:12px;fill:#1b1c1e">6.9 s</text>
+  <text x="690" y="1061" style="font-size:12px;fill:#1b1c1e">$0.00007</text>
+  <text x="800" y="1061" style="font-size:12px;fill:#1b1c1e">0</text>
+  <rect x="40" y="1068" width="1010" height="21" fill="#f6f8fb"/>
+  <text x="44" y="1083" style="font-size:12px;fill:#1b1c1e">7</text>
+  <text x="70" y="1083" style="font-size:12px;fill:#1b1c1e">Qwen4 35B-A3B</text>
+  <text x="300" y="1083" style="font-size:12px;fill:#1b1c1e">score</text>
+  <text x="380" y="1083" style="font-size:12px;fill:#1b1c1e">no</text>
+  <text x="470" y="1083" style="font-size:12px;fill:#1b1c1e">88%</text>
+  <text x="540" y="1083" style="font-size:12px;fill:#1b1c1e">81%</text>
+  <text x="610" y="1083" style="font-size:12px;fill:#1b1c1e">6.6 s</text>
+  <text x="690" y="1083" style="font-size:12px;fill:#1b1c1e">$0.00064</text>
+  <text x="800" y="1083" style="font-size:12px;fill:#1b1c1e">0</text>
+  <rect x="40" y="1090" width="1010" height="21" fill="#ffffff"/>
+  <text x="44" y="1105" style="font-size:12px;fill:#1b1c1e">6</text>
+  <text x="70" y="1105" style="font-size:12px;fill:#1b1c1e">Gemma 3 12B</text>
+  <text x="300" y="1105" style="font-size:12px;fill:#1b1c1e">score</text>
+  <text x="380" y="1105" style="font-size:12px;fill:#1b1c1e">no</text>
+  <text x="470" y="1105" style="font-size:12px;fill:#1b1c1e">50%</text>
+  <text x="540" y="1105" style="font-size:12px;fill:#1b1c1e">100%</text>
+  <text x="610" y="1105" style="font-size:12px;fill:#1b1c1e">8.0 s</text>
+  <text x="690" y="1105" style="font-size:12px;fill:#1b1c1e">$0.00039</text>
+  <text x="800" y="1105" style="font-size:12px;fill:#1b1c1e">0</text>
+  <rect x="40" y="1112" width="1010" height="21" fill="#f6f8fb"/>
+  <text x="44" y="1127" style="font-size:12px;fill:#1b1c1e">3</text>
+  <text x="70" y="1127" style="font-size:12px;fill:#1b1c1e">Liquid LFM-3 1.7B</text>
+  <text x="300" y="1127" style="font-size:12px;fill:#1b1c1e">score</text>
+  <text x="380" y="1127" style="font-size:12px;fill:#bc243d">YES</text>
+  <text x="470" y="1127" style="font-size:12px;fill:#1b1c1e">75%</text>
+  <text x="540" y="1127" style="font-size:12px;fill:#1b1c1e">94%</text>
+  <text x="610" y="1127" style="font-size:12px;fill:#1b1c1e">15.7 s</text>
+  <text x="690" y="1127" style="font-size:12px;fill:#1b1c1e">$0.00120</text>
+  <text x="800" y="1127" style="font-size:12px;fill:#1b1c1e">1/16</text>
+  <rect x="40" y="1134" width="1010" height="21" fill="#ffffff"/>
+  <text x="44" y="1149" style="font-size:12px;fill:#1b1c1e">4</text>
+  <text x="70" y="1149" style="font-size:12px;fill:#1b1c1e">Liquid LFM-2.5 24B-A2B</text>
+  <text x="300" y="1149" style="font-size:12px;fill:#1b1c1e">score</text>
+  <text x="380" y="1149" style="font-size:12px;fill:#bc243d">YES</text>
+  <text x="470" y="1149" style="font-size:12px;fill:#1b1c1e">75%</text>
+  <text x="540" y="1149" style="font-size:12px;fill:#1b1c1e">94%</text>
+  <text x="610" y="1149" style="font-size:12px;fill:#1b1c1e">14.9 s</text>
+  <text x="690" y="1149" style="font-size:12px;fill:#1b1c1e">$0.00484</text>
+  <text x="800" y="1149" style="font-size:12px;fill:#1b1c1e">3/16</text>
+  <rect x="1080" y="980" width="474" height="226" rx="6" class="box"/>
+  <text x="1092" y="1001" class="t b">Findings</text>
+  <text x="1092" y="1020" class="s">• Hidden reasoning, not $/token, drives cost: Liquid models bill</text>
+  <text x="1092" y="1039" class="s">  2–7k reasoning tokens per call → slow, no cheaper than Haiku.</text>
+  <text x="1092" y="1058" class="s">• Non-reasoning small models ARE cheap: Nemo $0.00007/question</text>
+  <text x="1092" y="1077" class="s">  (~20× cheaper than Haiku+judge), but said "$0" for a $14 generic!</text>
+  <text x="1092" y="1096" class="s">• The judge's gap-check round found the 2027 cost table that every</text>
+  <text x="1092" y="1115" class="s">  score-only run missed, so multi-search is on by default.</text>
+  <text x="1092" y="1134" class="s">• Escalation (small model fails → Haiku) caught 1–3 of 16.</text>
+  <text x="1092" y="1153" class="s">• Vectors: no measurable gain at this size; re-test at 100s of PDFs.</text>
+  <text x="1092" y="1172" class="s">• Real Firefox e2e PASS: install → inject → answer $960 in 9.3 s.</text>
+  <text x="1092" y="1191" class="s">• Total OpenRouter spend for dev + evals + tests: $0.72.</text>
+  <text x="44" y="1170" class="s">Facts = expected fact strings in the answer (boundary-aware) · Status = acceptable answer type · score = keep top retrieval hits ·</text>
+  <text x="44" y="1185" class="s">judge = LLM picks relevant results + names gaps → follow-up search round (max 2) · Escalated = steps retried on Claude Haiku 5.5</text>
+  <text x="44" y="1203" class="s">Suggested prod routing: cache/FAQ → no model · simple → Nemo-class · $ / eligibility / multi-part → Haiku + judge · details in eval/RESULTS.md</text>
+  </g>
+</svg>

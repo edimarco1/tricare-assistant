@@ -1,0 +1,1548 @@
+{
+ "version": "902e62240f",
+ "builtAt": "2026-12-09T19:56:57.993Z",
+ "docCount": 219,
+ "chunkCount": 1256,
+ "embeddingModel": "Xenova/bge-small-en-v1.5",
+ "sources": [
+  {
+   "id": "web:plans-new",
+   "title": "TRICARE 101",
+   "url": "https://www.tricare.mil/Plans/New",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:42.117Z"
+  },
+  {
+   "id": "web:plans-healthplans",
+   "title": "Health Plans",
+   "url": "https://www.tricare.mil/Plans/HealthPlans",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:43.224Z"
+  },
+  {
+   "id": "web:plans-dentalplans",
+   "title": "Dental Plans",
+   "url": "https://www.tricare.mil/Plans/DentalPlans",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:44.328Z"
+  },
+  {
+   "id": "web:plans-specialprograms",
+   "title": "Special Programs",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:45.456Z"
+  },
+  {
+   "id": "web:plans-healthplans-tfl",
+   "title": "TRICARE For Life",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TFL",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:47.015Z"
+  },
+  {
+   "id": "web:plans-healthplans-prime",
+   "title": "TRICARE Prime®",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/Prime",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:16:37.451Z"
+  },
+  {
+   "id": "web:plans-healthplans-tpr",
+   "title": "TRICARE Prime Remote",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TPR",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:47.946Z"
+  },
+  {
+   "id": "web:plans-healthplans-tpo",
+   "title": "TRICARE Prime Overseas",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TPO",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:48.985Z"
+  },
+  {
+   "id": "web:plans-healthplans-tpro",
+   "title": "TRICARE Prime Remote Overseas",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TPRO",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:50.036Z"
+  },
+  {
+   "id": "web:plans-healthplans-ts",
+   "title": "TRICARE Select®",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TS",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:51.209Z"
+  },
+  {
+   "id": "web:plans-healthplans-tso",
+   "title": "TRICARE Select Overseas",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TSO",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:52.271Z"
+  },
+  {
+   "id": "web:plans-healthplans-trs",
+   "title": "TRICARE Reserve Select®",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TRS",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:53.500Z"
+  },
+  {
+   "id": "web:plans-healthplans-trr",
+   "title": "TRICARE Retired Reserve®",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TRR",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:54.688Z"
+  },
+  {
+   "id": "web:plans-healthplans-tya",
+   "title": "TRICARE Young Adult",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TYA",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:55.764Z"
+  },
+  {
+   "id": "web:plans-healthplans-usfhp",
+   "title": "TRICARE Prime Option: Uniformed Services Family Health Plan",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/USFHP",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:56.613Z"
+  },
+  {
+   "id": "web:plans-healthplans-tfl-tfl_o",
+   "title": "Using TRICARE For Life Overseas",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TFL/TFL_O",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:18:58.969Z"
+  },
+  {
+   "id": "web:plans-healthplans-tfl-tfl_va",
+   "title": "Using TRICARE For Life at Veterans Affairs Facilities",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TFL/TFL_VA",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:00.030Z"
+  },
+  {
+   "id": "web:plans-healthplans-tfl-tfl_ohi",
+   "title": "Using TRICARE For Life with Other Health Insurance",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TFL/TFL_OHI",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:01.293Z"
+  },
+  {
+   "id": "web:plans-healthplans-prime-travelreimb",
+   "title": "Travel Reimbursement for Specialty Care",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/Prime/TravelReimb",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:02.193Z"
+  },
+  {
+   "id": "web:plans-healthplans-ts-usingts",
+   "title": "Using TRICARE Select",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TS/UsingTS",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:03.367Z"
+  },
+  {
+   "id": "web:plans-healthplans-trs-usingtrs",
+   "title": "Using TRICARE Reserve Select",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TRS/UsingTRS",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:04.430Z"
+  },
+  {
+   "id": "web:plans-healthplans-tricare-prime-demo",
+   "title": "TRICARE Prime® Demo",
+   "url": "https://www.tricare.mil/Plans/HealthPlans/TRICARE-Prime-Demo",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:24:28.997Z"
+  },
+  {
+   "id": "web:plans-enroll",
+   "title": "Enroll or Purchase a Plan",
+   "url": "https://www.tricare.mil/Plans/Enroll",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:06.704Z"
+  },
+  {
+   "id": "web:plans-enroll-prime",
+   "title": "TRICARE Prime",
+   "url": "https://www.tricare.mil/Plans/Enroll/Prime",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:08.117Z"
+  },
+  {
+   "id": "web:plans-enroll-tpr",
+   "title": "TRICARE Prime Remote",
+   "url": "https://www.tricare.mil/Plans/Enroll/TPR",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:09.104Z"
+  },
+  {
+   "id": "web:plans-enroll-tpo",
+   "title": "TRICARE Prime Overseas",
+   "url": "https://www.tricare.mil/Plans/Enroll/TPO",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:10.103Z"
+  },
+  {
+   "id": "web:plans-enroll-tpro",
+   "title": "TRICARE Prime Remote Overseas",
+   "url": "https://www.tricare.mil/Plans/Enroll/TPRO",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:11.204Z"
+  },
+  {
+   "id": "web:plans-enroll-select",
+   "title": "TRICARE Select",
+   "url": "https://www.tricare.mil/Plans/Enroll/Select",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:12.314Z"
+  },
+  {
+   "id": "web:plans-enroll-sos",
+   "title": "TRICARE Select Overseas",
+   "url": "https://www.tricare.mil/Plans/Enroll/SOS",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:13.489Z"
+  },
+  {
+   "id": "web:plans-enroll-trs",
+   "title": "TRICARE Reserve Select",
+   "url": "https://www.tricare.mil/Plans/Enroll/TRS",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:15.803Z"
+  },
+  {
+   "id": "web:plans-enroll-trr",
+   "title": "TRICARE Retired Reserve",
+   "url": "https://www.tricare.mil/Plans/Enroll/TRR",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:16.890Z"
+  },
+  {
+   "id": "web:plans-enroll-tya",
+   "title": "TRICARE Young Adult",
+   "url": "https://www.tricare.mil/Plans/Enroll/TYA",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:18.017Z"
+  },
+  {
+   "id": "web:plans-specialprograms-chcbp",
+   "title": "Continued Health Care Benefit Program",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms/CHCBP",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:19.174Z"
+  },
+  {
+   "id": "web:plans-enroll-openseason",
+   "title": "TRICARE Open Season",
+   "url": "https://www.tricare.mil/Plans/Enroll/OpenSeason",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:19.977Z"
+  },
+  {
+   "id": "web:plans-enroll-prime-enrollmentfees",
+   "title": "TRICARE Prime Enrollment Fees",
+   "url": "https://www.tricare.mil/Plans/Enroll/Prime/EnrollmentFees",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:21.418Z"
+  },
+  {
+   "id": "web:plans-enroll-prime-whencoveragebegins",
+   "title": "When Coverage Begins",
+   "url": "https://www.tricare.mil/Plans/Enroll/Prime/WhenCoverageBegins",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:22.360Z"
+  },
+  {
+   "id": "web:plans-enroll-tpr-whencoveragebegins",
+   "title": "When Coverage Begins",
+   "url": "https://www.tricare.mil/Plans/Enroll/TPR/WhenCoverageBegins",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:23.497Z"
+  },
+  {
+   "id": "web:plans-enroll-trs-premiums",
+   "title": "TRICARE Reserve Select Monthly Premiums",
+   "url": "https://www.tricare.mil/Plans/Enroll/TRS/Premiums",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:26.890Z"
+  },
+  {
+   "id": "web:plans-enroll-trs-whencoveragebegins",
+   "title": "When Coverage Begins",
+   "url": "https://www.tricare.mil/Plans/Enroll/TRS/WhenCoverageBegins",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:28.048Z"
+  },
+  {
+   "id": "web:plans-enroll-trr-premiums",
+   "title": "TRICARE Retired Reserve Monthly Premiums",
+   "url": "https://www.tricare.mil/Plans/Enroll/TRR/Premiums",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:29.108Z"
+  },
+  {
+   "id": "web:plans-enroll-trr-whencoveragebegins",
+   "title": "When Coverage Begins",
+   "url": "https://www.tricare.mil/Plans/Enroll/TRR/WhenCoverageBegins",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:30.223Z"
+  },
+  {
+   "id": "web:plans-enroll-tya-premiums",
+   "title": "TRICARE Young Adult Monthly Premiums",
+   "url": "https://www.tricare.mil/Plans/Enroll/TYA/Premiums",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:31.316Z"
+  },
+  {
+   "id": "web:plans-enroll-tya-whencoveragebegins",
+   "title": "When Coverage Begins",
+   "url": "https://www.tricare.mil/Plans/Enroll/TYA/WhenCoverageBegins",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:32.485Z"
+  },
+  {
+   "id": "web:plans-enroll-tya-changeoptions",
+   "title": "Changing Your Coverage Option",
+   "url": "https://www.tricare.mil/Plans/Enroll/TYA/ChangeOptions",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:33.505Z"
+  },
+  {
+   "id": "web:plans-eligibility",
+   "title": "Eligibility",
+   "url": "https://www.tricare.mil/Plans/Eligibility",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:34.548Z"
+  },
+  {
+   "id": "web:plans-eligibility-deers",
+   "title": "Defense Enrollment Eligibility Reporting System",
+   "url": "https://www.tricare.mil/Plans/Eligibility/DEERS",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:35.671Z"
+  },
+  {
+   "id": "web:plans-eligibility-idcards",
+   "title": "ID Cards",
+   "url": "https://www.tricare.mil/Plans/Eligibility/IDCards",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:36.691Z"
+  },
+  {
+   "id": "web:plans-eligibility-adsmandfamilies",
+   "title": "Active Duty Service Members and Families",
+   "url": "https://www.tricare.mil/Plans/Eligibility/ADSMandFamilies",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:37.786Z"
+  },
+  {
+   "id": "web:plans-eligibility-ngrmandfamilies",
+   "title": "National Guard and Reserve Members and Their Family Members",
+   "url": "https://www.tricare.mil/Plans/Eligibility/NGRMandFamilies",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:38.913Z"
+  },
+  {
+   "id": "web:plans-eligibility-rsmandfamilies",
+   "title": "Retired Service Members and Families",
+   "url": "https://www.tricare.mil/Plans/Eligibility/RSMandFamilies",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:40.114Z"
+  },
+  {
+   "id": "web:plans-eligibility-ngrrandfamilies",
+   "title": "Retired Reserve Members and Family Members",
+   "url": "https://www.tricare.mil/Plans/Eligibility/NGRRandFamilies",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:41.084Z"
+  },
+  {
+   "id": "web:plans-eligibility-medicareeligible",
+   "title": "Beneficiaries Eligible for TRICARE and Medicare",
+   "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:42.488Z"
+  },
+  {
+   "id": "web:plans-eligibility-survivors",
+   "title": "Survivors",
+   "url": "https://www.tricare.mil/Plans/Eligibility/Survivors",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:43.290Z"
+  },
+  {
+   "id": "web:plans-eligibility-children",
+   "title": "Children",
+   "url": "https://www.tricare.mil/Plans/Eligibility/Children",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:44.469Z"
+  },
+  {
+   "id": "web:plans-eligibility-formerspouses",
+   "title": "Former Spouses",
+   "url": "https://www.tricare.mil/Plans/Eligibility/FormerSpouses",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:45.572Z"
+  },
+  {
+   "id": "web:plans-eligibility-mohandfamilies",
+   "title": "Medal of Honor Recipients and Families",
+   "url": "https://www.tricare.mil/Plans/Eligibility/MOHandFamilies",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:46.701Z"
+  },
+  {
+   "id": "web:plans-eligibility-depparentsparentsinlaw",
+   "title": "Dependent Parents and Parents-in-Law",
+   "url": "https://www.tricare.mil/Plans/Eligibility/DepParentsParentsInLaw",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:47.768Z"
+  },
+  {
+   "id": "web:plans-eligibility-ffmandfamilies",
+   "title": "Foreign Force Members and Their Family Members",
+   "url": "https://www.tricare.mil/Plans/Eligibility/FFMandFamilies",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:48.915Z"
+  },
+  {
+   "id": "web:plans-eligibility-other",
+   "title": "Other Potential Beneficiaries",
+   "url": "https://www.tricare.mil/Plans/Eligibility/Other",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:49.975Z"
+  },
+  {
+   "id": "web:plans-eligibility-losseligibility",
+   "title": "Loss of Eligibility",
+   "url": "https://www.tricare.mil/Plans/Eligibility/LossEligibility",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:51.089Z"
+  },
+  {
+   "id": "web:plans-eligibility-idcards-showingyourid",
+   "title": "Showing Your ID to Providers",
+   "url": "https://www.tricare.mil/Plans/Eligibility/IDCards/ShowingYourID",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:52.138Z"
+  },
+  {
+   "id": "web:plans-eligibility-ngrmandfamilies-activated",
+   "title": "When Activated",
+   "url": "https://www.tricare.mil/Plans/Eligibility/NGRMandFamilies/Activated",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:53.346Z"
+  },
+  {
+   "id": "web:plans-eligibility-ngrmandfamilies-deactivated",
+   "title": "When Deactivated",
+   "url": "https://www.tricare.mil/Plans/Eligibility/NGRMandFamilies/Deactivated",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:54.353Z"
+  },
+  {
+   "id": "web:plans-eligibility-ngrmandfamilies-inactive",
+   "title": "When Inactive",
+   "url": "https://www.tricare.mil/Plans/Eligibility/NGRMandFamilies/Inactive",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:55.442Z"
+  },
+  {
+   "id": "web:plans-eligibility-survivors-surv_adsm",
+   "title": "Survivors of Active Duty Service Members",
+   "url": "https://www.tricare.mil/Plans/Eligibility/Survivors/Surv_ADSM",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:56.590Z"
+  },
+  {
+   "id": "web:plans-eligibility-survivors-surv_rsm",
+   "title": "Survivors of Retired Service Members",
+   "url": "https://www.tricare.mil/Plans/Eligibility/Survivors/Surv_RSM",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:57.734Z"
+  },
+  {
+   "id": "web:plans-eligibility-survivors-surv_nangr",
+   "title": "Survivors of National Guard and Reserve Members",
+   "url": "https://www.tricare.mil/Plans/Eligibility/Survivors/Surv_NANGR",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:19:58.818Z"
+  },
+  {
+   "id": "web:plans-eligibility-ngrmandfamilies-lodcare",
+   "title": "Line of Duty Care",
+   "url": "https://www.tricare.mil/Plans/Eligibility/NGRMandFamilies/LODCare",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:00.224Z"
+  },
+  {
+   "id": "web:plans-eligibility-ngrmandfamilies-activated-preactbenefits",
+   "title": "Pre-Activation Benefits",
+   "url": "https://www.tricare.mil/Plans/Eligibility/NGRMandFamilies/Activated/PreActBenefits",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:01.123Z"
+  },
+  {
+   "id": "web:plans-eligibility-deers-requireddocuments",
+   "title": "Required Documents",
+   "url": "https://www.tricare.mil/Plans/Eligibility/DEERS/RequiredDocuments",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:02.142Z"
+  },
+  {
+   "id": "web:plans-eligibility-medicareeligible-adsm",
+   "title": "Active Duty Service Members",
+   "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible/ADSM",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:24:30.723Z"
+  },
+  {
+   "id": "web:plans-eligibility-medicareeligible-adfm",
+   "title": "Active Duty Family Members",
+   "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible/ADFM",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:24:31.831Z"
+  },
+  {
+   "id": "web:plans-eligibility-medicareeligible-retiree_and_family",
+   "title": "Retired Service Members and Their Family Members",
+   "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible/Retiree_and_Family",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:24:32.838Z"
+  },
+  {
+   "id": "web:plans-eligibility-medicareeligible-trs",
+   "title": "Beneficiaries Using TRICARE Reserve Select",
+   "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible/TRS",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:24:33.878Z"
+  },
+  {
+   "id": "web:plans-eligibility-medicareeligible-trr",
+   "title": "Beneficiaries Using TRICARE Retired Reserve",
+   "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible/TRR",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:24:34.925Z"
+  },
+  {
+   "id": "web:plans-eligibility-medicareeligible-noparta",
+   "title": "Beneficiaries Who Don't Qualify for Medicare Part A",
+   "url": "https://www.tricare.mil/Plans/Eligibility/MedicareEligible/NoPartA",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:24:37.268Z"
+  },
+  {
+   "id": "web:plans-eligibility-survivors-surv_tya",
+   "title": "Surviving Children Who May Qualify for TRICARE Young Adult",
+   "url": "https://www.tricare.mil/Plans/Eligibility/Survivors/Surv_TYA",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:03.241Z"
+  },
+  {
+   "id": "web:plans-new-newadsm",
+   "title": "New Active Duty Service Members",
+   "url": "https://www.tricare.mil/Plans/New/NewADSM",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:04.258Z"
+  },
+  {
+   "id": "web:plans-new-newngrm",
+   "title": "National Guard or Reserve Members",
+   "url": "https://www.tricare.mil/Plans/New/NewNGRM",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:05.343Z"
+  },
+  {
+   "id": "web:plans-new-newfngrm",
+   "title": "Family Members of National Guard or Reserve Members",
+   "url": "https://www.tricare.mil/Plans/New/NewFNGRM",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:06.474Z"
+  },
+  {
+   "id": "web:plans-ohi",
+   "title": "Using TRICARE With Other Health Coverage",
+   "url": "https://www.tricare.mil/Plans/OHI",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:07.598Z"
+  },
+  {
+   "id": "web:plans-ohi-pharmacyohi",
+   "title": "OHI and Pharmacy Benefits",
+   "url": "https://www.tricare.mil/Plans/OHI/PharmacyOHI",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:08.699Z"
+  },
+  {
+   "id": "web:plans-ohi-philohichecklist",
+   "title": "Philippines Itemized OHI Claim Checklist",
+   "url": "https://www.tricare.mil/Plans/OHI/PhilOHIChecklist",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:09.809Z"
+  },
+  {
+   "id": "web:plans-ohi-suppinsurance",
+   "title": "Supplemental Insurance",
+   "url": "https://www.tricare.mil/Plans/OHI/SuppInsurance",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:10.914Z"
+  },
+  {
+   "id": "web:plans-specialprograms-plus",
+   "title": "TRICARE Plus",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms/Plus",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:12.018Z"
+  },
+  {
+   "id": "web:plans-specialprograms-tamp",
+   "title": "Transitional Assistance Management Program",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms/TAMP",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:13.138Z"
+  },
+  {
+   "id": "web:plans-specialprograms-acd",
+   "title": "Autism Care Demonstration",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms/ACD",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:14.484Z"
+  },
+  {
+   "id": "web:plans-specialprograms-echo",
+   "title": "Extended Care Health Option",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms/ECHO",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:16.589Z"
+  },
+  {
+   "id": "web:plans-specialprograms-provisionalcoverage",
+   "title": "Provisional Coverage Program",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms/ProvisionalCoverage",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:17.803Z"
+  },
+  {
+   "id": "web:plans-specialprograms-tamp-primeoptions",
+   "title": "TRICARE Prime Options",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms/TAMP/PrimeOptions",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:19.826Z"
+  },
+  {
+   "id": "web:plans-specialprograms-tamp-selectoptions",
+   "title": "TRICARE Select Options",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms/TAMP/SelectOptions",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:20.981Z"
+  },
+  {
+   "id": "web:plans-specialprograms-tamp-dentaloptions",
+   "title": "Dental Options",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms/TAMP/DentalOptions",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:22.042Z"
+  },
+  {
+   "id": "web:plans-specialprograms-acd-qanda",
+   "title": "Questions & Answers",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms/ACD/QandA",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:33:55.179Z"
+  },
+  {
+   "id": "web:plans-specialprograms-echo-benefits",
+   "title": "Benefits",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms/ECHO/Benefits",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:23.120Z"
+  },
+  {
+   "id": "web:plans-specialprograms-echo-costslimits",
+   "title": "Costs and Coverage Limits",
+   "url": "https://www.tricare.mil/Plans/SpecialPrograms/ECHO/CostsLimits",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:24.245Z"
+  },
+  {
+   "id": "web:costs",
+   "title": "All Costs",
+   "url": "https://www.tricare.mil/Costs",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:25.274Z"
+  },
+  {
+   "id": "web:costs-compare",
+   "title": "Health Plan Costs",
+   "url": "https://www.tricare.mil/Costs/Compare",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:26:36.842Z"
+  },
+  {
+   "id": "web:costs-cost-terms",
+   "title": "Cost Terms",
+   "url": "https://www.tricare.mil/Costs/Cost-Terms",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:27.663Z"
+  },
+  {
+   "id": "web:costs-dentalcosts",
+   "title": "Dental Costs",
+   "url": "https://www.tricare.mil/Costs/DentalCosts",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:28.683Z"
+  },
+  {
+   "id": "web:costs-payfees",
+   "title": "Pay My Bill",
+   "url": "https://www.tricare.mil/Costs/PayFees",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:30.102Z"
+  },
+  {
+   "id": "web:costs-cost-terms-catastrophic-cap",
+   "title": "Catastrophic Cap",
+   "url": "https://www.tricare.mil/Costs/Cost-Terms/Catastrophic-Cap",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:33.174Z"
+  },
+  {
+   "id": "web:costs-pos",
+   "title": "Point-of-Service Option",
+   "url": "https://www.tricare.mil/Costs/POS",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:34.323Z"
+  },
+  {
+   "id": "web:costs-dentalcosts-tdp",
+   "title": "TRICARE Dental Program Costs",
+   "url": "https://www.tricare.mil/Costs/DentalCosts/TDP",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:35.631Z"
+  },
+  {
+   "id": "web:costs-dentalcosts-tdp-premiums",
+   "title": "Monthly Premiums",
+   "url": "https://www.tricare.mil/Costs/DentalCosts/TDP/Premiums",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:36.712Z"
+  },
+  {
+   "id": "web:costs-payfees-primefees",
+   "title": "TRICARE Prime Enrollment Fees",
+   "url": "https://www.tricare.mil/Costs/PayFees/PrimeFees",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:37.782Z"
+  },
+  {
+   "id": "web:costs-payfees-selectfees",
+   "title": "TRICARE Select Enrollment Fees",
+   "url": "https://www.tricare.mil/Costs/PayFees/SelectFees",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:38.910Z"
+  },
+  {
+   "id": "web:costs-payfees-trspremiums",
+   "title": "TRICARE Reserve Select Monthly Premiums",
+   "url": "https://www.tricare.mil/Costs/PayFees/TRSPremiums",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:40.129Z"
+  },
+  {
+   "id": "web:costs-payfees-trrpremiums",
+   "title": "TRICARE Retired Reserve Monthly Premiums",
+   "url": "https://www.tricare.mil/Costs/PayFees/TRRPremiums",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:41.242Z"
+  },
+  {
+   "id": "web:costs-payfees-tyapremiums",
+   "title": "TRICARE Young Adult Monthly Premiums",
+   "url": "https://www.tricare.mil/Costs/PayFees/TYAPremiums",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:42.336Z"
+  },
+  {
+   "id": "web:costs-payfees-medpartbfees",
+   "title": "Medicare Part B Premiums for TRICARE For Life",
+   "url": "https://www.tricare.mil/Costs/PayFees/MedPartBFees",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:44.464Z"
+  },
+  {
+   "id": "web:costs-payfees-tdppremiums",
+   "title": "TRICARE Dental Program Premiums",
+   "url": "https://www.tricare.mil/Costs/PayFees/TDPPremiums",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:45.486Z"
+  },
+  {
+   "id": "web:costs-dentalcosts-tdp-costshares",
+   "title": "Cost-Shares",
+   "url": "https://www.tricare.mil/Costs/DentalCosts/TDP/CostShares",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:53.341Z"
+  },
+  {
+   "id": "web:costs-dentalcosts-tdp-maximums",
+   "title": "Plan Maximums",
+   "url": "https://www.tricare.mil/Costs/DentalCosts/TDP/Maximums",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:54.488Z"
+  },
+  {
+   "id": "web:costs-pharmacycosts",
+   "title": "Pharmacy Costs",
+   "url": "https://www.tricare.mil/Costs/PharmacyCosts",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:24:39.864Z"
+  },
+  {
+   "id": "web:costs-allcosts-chcbp",
+   "title": "Continued Health Care Benefit Program",
+   "url": "https://www.tricare.mil/Costs/AllCosts/CHCBP",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:24:41.047Z"
+  },
+  {
+   "id": "web:coveredservices-pharmacy",
+   "title": "Pharmacy",
+   "url": "https://www.tricare.mil/CoveredServices/Pharmacy",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:20:58.932Z"
+  },
+  {
+   "id": "web:coveredservices-pharmacy-fillprescriptions",
+   "title": "Fill Prescriptions",
+   "url": "https://www.tricare.mil/CoveredServices/Pharmacy/FillPrescriptions",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:00.337Z"
+  },
+  {
+   "id": "web:coveredservices-pharmacy-drugs",
+   "title": "Drug Coverage",
+   "url": "https://www.tricare.mil/CoveredServices/Pharmacy/Drugs",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:02.418Z"
+  },
+  {
+   "id": "web:coveredservices-pharmacy-managescripts",
+   "title": "Manage My Pharmacy Benefits",
+   "url": "https://www.tricare.mil/CoveredServices/Pharmacy/ManageScripts",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:03.411Z"
+  },
+  {
+   "id": "web:coveredservices-pharmacy-fillprescriptions-militarypharm",
+   "title": "Military Pharmacies",
+   "url": "https://www.tricare.mil/CoveredServices/Pharmacy/FillPrescriptions/MilitaryPharm",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:05.867Z"
+  },
+  {
+   "id": "web:coveredservices-pharmacy-fillprescriptions-homedelivery",
+   "title": "Home Delivery",
+   "url": "https://www.tricare.mil/CoveredServices/Pharmacy/FillPrescriptions/HomeDelivery",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:06.832Z"
+  },
+  {
+   "id": "web:coveredservices-pharmacy-drugs-otcdrugssupplies",
+   "title": "Over-the-Counter Drugs and Supplies",
+   "url": "https://www.tricare.mil/CoveredServices/Pharmacy/Drugs/OTCDrugsSupplies",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:22.301Z"
+  },
+  {
+   "id": "web:coveredservices-pharmacy-fillprescriptions-retail",
+   "title": "Network and Non-Network Pharmacies",
+   "url": "https://www.tricare.mil/CoveredServices/Pharmacy/FillPrescriptions/Retail",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:24:43.603Z"
+  },
+  {
+   "id": "web:lifeevents",
+   "title": "Qualifying Life Events",
+   "url": "https://www.tricare.mil/LifeEvents",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:23.400Z"
+  },
+  {
+   "id": "web:lifeevents-retiring",
+   "title": "Retiring",
+   "url": "https://www.tricare.mil/LifeEvents/Retiring",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:25.637Z"
+  },
+  {
+   "id": "web:lifeevents-separating",
+   "title": "Separating From Active Duty",
+   "url": "https://www.tricare.mil/LifeEvents/Separating",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:26.672Z"
+  },
+  {
+   "id": "web:lifeevents-baby",
+   "title": "Giving Birth or Adopting",
+   "url": "https://www.tricare.mil/LifeEvents/Baby",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:16:41.408Z"
+  },
+  {
+   "id": "web:lifeevents-marriage",
+   "title": "Getting Married",
+   "url": "https://www.tricare.mil/LifeEvents/Marriage",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:28.023Z"
+  },
+  {
+   "id": "web:lifeevents-moving",
+   "title": "Moving",
+   "url": "https://www.tricare.mil/LifeEvents/Moving",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:29.097Z"
+  },
+  {
+   "id": "web:lifeevents-divorce",
+   "title": "Getting a Divorce or Annulment",
+   "url": "https://www.tricare.mil/LifeEvents/Divorce",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:30.040Z"
+  },
+  {
+   "id": "web:lifeevents-medicare",
+   "title": "Becoming Medicare-Eligible",
+   "url": "https://www.tricare.mil/LifeEvents/Medicare",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:31.453Z"
+  },
+  {
+   "id": "web:lifeevents-college",
+   "title": "Going to College",
+   "url": "https://www.tricare.mil/LifeEvents/College",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:32.387Z"
+  },
+  {
+   "id": "web:lifeevents-losing-or-gaining-ohi-medicare-medicaid",
+   "title": "Losing or Gaining Other Health Insurance, Medicare, or Medicaid",
+   "url": "https://www.tricare.mil/LifeEvents/Losing-or-Gaining-OHI-Medicare-Medicaid",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:34.530Z"
+  },
+  {
+   "id": "web:lifeevents-deathinfamily",
+   "title": "Death in the Family",
+   "url": "https://www.tricare.mil/LifeEvents/DeathinFamily",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:35.629Z"
+  },
+  {
+   "id": "web:lifeevents-moving-when-deploying",
+   "title": "Moving When Deploying",
+   "url": "https://www.tricare.mil/LifeEvents/Moving-When-Deploying",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:36.716Z"
+  },
+  {
+   "id": "web:lifeevents-injuredonad",
+   "title": "Injured on Active Duty",
+   "url": "https://www.tricare.mil/LifeEvents/InjuredonAD",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:37.973Z"
+  },
+  {
+   "id": "web:lifeevents-activating",
+   "title": "Activating",
+   "url": "https://www.tricare.mil/LifeEvents/Activating",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:38.992Z"
+  },
+  {
+   "id": "web:lifeevents-deactivating",
+   "title": "Deactivating",
+   "url": "https://www.tricare.mil/LifeEvents/Deactivating",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:40.069Z"
+  },
+  {
+   "id": "web:lifeevents-qle-govt",
+   "title": "Government-Directed Change",
+   "url": "https://www.tricare.mil/LifeEvents/QLE/Govt",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:41.173Z"
+  },
+  {
+   "id": "web:lifeevents-baby-adopting",
+   "title": "Adopting a Child",
+   "url": "https://www.tricare.mil/LifeEvents/Baby/Adopting",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:42.261Z"
+  },
+  {
+   "id": "web:lifeevents-baby-placement",
+   "title": "Placement of a Child in Sponsor’s Home",
+   "url": "https://www.tricare.mil/LifeEvents/Baby/Placement",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:43.366Z"
+  },
+  {
+   "id": "web:lifeevents-retiring-guardreserve",
+   "title": "Retiring from the National Guard or Reserve",
+   "url": "https://www.tricare.mil/LifeEvents/Retiring/GuardReserve",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:44.487Z"
+  },
+  {
+   "id": "web:lifeevents-retiring-medicalretirement",
+   "title": "Medical Retirement",
+   "url": "https://www.tricare.mil/LifeEvents/Retiring/MedicalRetirement",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:45.658Z"
+  },
+  {
+   "id": "web:lifeevents-injuredonad-disability",
+   "title": "Disability and Medicare",
+   "url": "https://www.tricare.mil/LifeEvents/InjuredonAD/Disability",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:46.730Z"
+  },
+  {
+   "id": "web:lifeevents-separating-spouseinmilitary",
+   "title": "If You're Married to a Service Member",
+   "url": "https://www.tricare.mil/LifeEvents/Separating/SpouseInMilitary",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:48.976Z"
+  },
+  {
+   "id": "web:lifeevents-baby-gettingtricareforchild",
+   "title": "Getting TRICARE for Your Child",
+   "url": "https://www.tricare.mil/LifeEvents/Baby/GettingTRICAREforChild",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:50.056Z"
+  },
+  {
+   "id": "web:lifeevents-baby-pregnancycare",
+   "title": "Pregnancy Care",
+   "url": "https://www.tricare.mil/LifeEvents/Baby/PregnancyCare",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:51.168Z"
+  },
+  {
+   "id": "web:lifeevents-baby-newbornwellbaby",
+   "title": "Newborn and Well-Baby Care",
+   "url": "https://www.tricare.mil/LifeEvents/Baby/NewbornWellBaby",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:52.342Z"
+  },
+  {
+   "id": "web:lifeevents-moving-prime",
+   "title": "TRICARE Prime",
+   "url": "https://www.tricare.mil/LifeEvents/Moving/Prime",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:53.591Z"
+  },
+  {
+   "id": "web:lifeevents-moving-tpr",
+   "title": "TRICARE Prime Remote",
+   "url": "https://www.tricare.mil/LifeEvents/Moving/TPR",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:54.637Z"
+  },
+  {
+   "id": "web:lifeevents-moving-tpo_tpro",
+   "title": "TRICARE Prime Overseas or TRICARE Prime Remote Overseas",
+   "url": "https://www.tricare.mil/LifeEvents/Moving/TPO_TPRO",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:55.763Z"
+  },
+  {
+   "id": "web:lifeevents-moving-tse",
+   "title": "TRICARE Select",
+   "url": "https://www.tricare.mil/LifeEvents/Moving/TSE",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:56.954Z"
+  },
+  {
+   "id": "web:lifeevents-moving-tso",
+   "title": "TRICARE Select Overseas",
+   "url": "https://www.tricare.mil/LifeEvents/Moving/TSO",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:57.989Z"
+  },
+  {
+   "id": "web:lifeevents-moving-trs_trr",
+   "title": "TRICARE Reserve Select or TRICARE Retired Reserve",
+   "url": "https://www.tricare.mil/LifeEvents/Moving/TRS_TRR",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:21:59.242Z"
+  },
+  {
+   "id": "web:lifeevents-moving-tya",
+   "title": "TRICARE Young Adult",
+   "url": "https://www.tricare.mil/LifeEvents/Moving/TYA",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:00.339Z"
+  },
+  {
+   "id": "web:lifeevents-moving-tfl",
+   "title": "TRICARE For Life",
+   "url": "https://www.tricare.mil/LifeEvents/Moving/TFL",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:01.324Z"
+  },
+  {
+   "id": "web:lifeevents-moving-usfhp",
+   "title": "Uniformed Services Family Health Plan",
+   "url": "https://www.tricare.mil/LifeEvents/Moving/USFHP",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:02.684Z"
+  },
+  {
+   "id": "web:lifeevents-divorce-custody",
+   "title": "Custody Scenarios",
+   "url": "https://www.tricare.mil/LifeEvents/Divorce/Custody",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:03.617Z"
+  },
+  {
+   "id": "web:lifeevents-college-healthcareplans",
+   "title": "Healthcare Plans",
+   "url": "https://www.tricare.mil/LifeEvents/College/HealthCarePlans",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:04.795Z"
+  },
+  {
+   "id": "web:lifeevents-college-graduating",
+   "title": "Graduating from College",
+   "url": "https://www.tricare.mil/LifeEvents/College/Graduating",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:05.963Z"
+  },
+  {
+   "id": "web:lifeevents-moving-when-deploying-gettingcare",
+   "title": "Getting Care When Deployed",
+   "url": "https://www.tricare.mil/LifeEvents/Moving-When-Deploying/GettingCare",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:06.926Z"
+  },
+  {
+   "id": "web:lifeevents-moving-when-deploying-remotelocations",
+   "title": "Deployed in Remote Locations",
+   "url": "https://www.tricare.mil/LifeEvents/Moving-When-Deploying/RemoteLocations",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:08.066Z"
+  },
+  {
+   "id": "web:lifeevents-injuredonad-benefits",
+   "title": "Benefits for Injured Service Members",
+   "url": "https://www.tricare.mil/LifeEvents/InjuredonAD/Benefits",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:09.414Z"
+  },
+  {
+   "id": "web:lifeevents-injuredonad-transitionva",
+   "title": "Transitioning from TRICARE to Veterans Affairs",
+   "url": "https://www.tricare.mil/LifeEvents/InjuredonAD/TransitionVA",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:10.382Z"
+  },
+  {
+   "id": "web:lifeevents-activating-preactbenefits",
+   "title": "Pre-Activation Benefits",
+   "url": "https://www.tricare.mil/LifeEvents/Activating/PreActBenefits",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:11.749Z"
+  },
+  {
+   "id": "web:lifeevents-baby-pregnancycare-dental",
+   "title": "Dental Care During Pregnancy",
+   "url": "https://www.tricare.mil/LifeEvents/Baby/PregnancyCare/Dental",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:12.500Z"
+  },
+  {
+   "id": "web:lifeevents-childturning21",
+   "title": "Children Turning 21",
+   "url": "https://www.tricare.mil/LifeEvents/ChildTurning21",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:24:45.367Z"
+  },
+  {
+   "id": "web:coveredservices",
+   "title": "Is It Covered?",
+   "url": "https://www.tricare.mil/CoveredServices",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:13.535Z"
+  },
+  {
+   "id": "web:coveredservices-dental",
+   "title": "Dental Care",
+   "url": "https://www.tricare.mil/CoveredServices/Dental",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:14.765Z"
+  },
+  {
+   "id": "web:coveredservices-mental",
+   "title": "Mental Healthcare",
+   "url": "https://www.tricare.mil/CoveredServices/Mental",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:15.922Z"
+  },
+  {
+   "id": "web:coveredservices-reproductive-health",
+   "title": "Reproductive Health",
+   "url": "https://www.tricare.mil/CoveredServices/Reproductive-Health",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:17.011Z"
+  },
+  {
+   "id": "web:coveredservices-specialneeds",
+   "title": "Special Needs",
+   "url": "https://www.tricare.mil/CoveredServices/SpecialNeeds",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:18.251Z"
+  },
+  {
+   "id": "web:coveredservices-vision",
+   "title": "Vision",
+   "url": "https://www.tricare.mil/CoveredServices/Vision",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:19.288Z"
+  },
+  {
+   "id": "web:coveredservices-howbenefitbecomescovered",
+   "title": "How a Benefit Becomes Covered",
+   "url": "https://www.tricare.mil/CoveredServices/HowBenefitBecomesCovered",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:20.268Z"
+  },
+  {
+   "id": "web:coveredservices-dental-tdp",
+   "title": "TRICARE Dental Program",
+   "url": "https://www.tricare.mil/CoveredServices/Dental/TDP",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:21.551Z"
+  },
+  {
+   "id": "web:coveredservices-dental-addental",
+   "title": "Active Duty Dental Care",
+   "url": "https://www.tricare.mil/CoveredServices/Dental/ADDental",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:22.687Z"
+  },
+  {
+   "id": "web:coveredservices-dental-retireesurvivorbenefit",
+   "title": "Dental Benefits for Retirees and Survivors",
+   "url": "https://www.tricare.mil/CoveredServices/Dental/RetireeSurvivorBenefit",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:23.635Z"
+  },
+  {
+   "id": "web:coveredservices-vision-eyeexams",
+   "title": "Eye Exams",
+   "url": "https://www.tricare.mil/CoveredServices/Vision/EyeExams",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:24.911Z"
+  },
+  {
+   "id": "web:coveredservices-mental-gettingmhcare",
+   "title": "Emergency & Nonemergency Mental Health Care",
+   "url": "https://www.tricare.mil/CoveredServices/Mental/GettingMHCare",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:26.335Z"
+  },
+  {
+   "id": "web:coveredservices-dental-ngrdental",
+   "title": "National Guard and Reserve Dental Care",
+   "url": "https://www.tricare.mil/CoveredServices/Dental/NGRDental",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:26.967Z"
+  },
+  {
+   "id": "web:coveredservices-mental-mentalhealthappts",
+   "title": "Mental Health Appointments",
+   "url": "https://www.tricare.mil/CoveredServices/Mental/MentalHealthAppts",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:28.154Z"
+  },
+  {
+   "id": "web:coveredservices-vision-glassescontacts",
+   "title": "Glasses and Contacts",
+   "url": "https://www.tricare.mil/CoveredServices/Vision/GlassesContacts",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:30.495Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-urgentcare",
+   "title": "Urgent Care",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/UrgentCare",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:31.789Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-emergencycare",
+   "title": "Emergency Care",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/EmergencyCare",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:33.068Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-mentalhealththerapeuticservices",
+   "title": "Mental Health Therapy",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/MentalHealthTherapeuticServices",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:35.264Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-assistedreproductiveservices",
+   "title": "Assisted Reproductive Technology Services",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/AssistedReproductiveServices",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:35.894Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-birthcontrol",
+   "title": "Birth Control",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/BirthControl",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:37.095Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-infertilitytreatment",
+   "title": "Infertility Diagnosis and Treatment",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/InfertilityTreatment",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:38.484Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-prenatalcare",
+   "title": "Prenatal Care",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/PrenatalCare",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:39.239Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-wellwomanexam",
+   "title": "Well-Woman Exam",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/WellWomanExam",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:40.506Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-appliedbehavioranalysis",
+   "title": "Applied Behavior Analysis",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/AppliedBehaviorAnalysis",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:16:39.156Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-durablemedicalequipment",
+   "title": "Durable Medical Equipment",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/DurableMedicalEquipment",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:41.606Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-hospicecare",
+   "title": "Hospice Care",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/HospiceCare",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:42.689Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-wellchildcare",
+   "title": "Well-Child Care",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/WellChildCare",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:43.765Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-chiropracticcare",
+   "title": "Chiropractic Care",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/ChiropracticCare",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:44.853Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-breastpumpssupplies",
+   "title": "Breast Pumps and Supplies",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/BreastPumpsSupplies",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:46.519Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-eyeexams",
+   "title": "Eye Exams",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/EyeExams",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:48.403Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-specialtydrugs",
+   "title": "Specialty Drugs",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/SpecialtyDrugs",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:49.364Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-ambulanceservices",
+   "title": "Ambulance Services",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/AmbulanceServices",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:51.015Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-lasiksurgery",
+   "title": "LASIK Surgery",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/LASIKSurgery",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:53.050Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-substanceusedisordertreatment",
+   "title": "Substance Use Disorder Treatment",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/SubstanceUseDisorderTreatment",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:55.246Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-physicaltherapy",
+   "title": "Physical Therapy",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/PhysicalTherapy",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:56.384Z"
+  },
+  {
+   "id": "web:coveredservices-isitcovered-partialhospitalization",
+   "title": "Partial Hospitalization (Psychiatric and Substance Use Disorder)",
+   "url": "https://www.tricare.mil/CoveredServices/IsItCovered/PartialHospitalization",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:22:57.525Z"
+  },
+  {
+   "id": "web:patientresources-claims",
+   "title": "Filing Claims",
+   "url": "https://www.tricare.mil/PatientResources/Claims",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:23:01.136Z"
+  },
+  {
+   "id": "web:patientresources-claims-medicalclaims",
+   "title": "Medical Claims",
+   "url": "https://www.tricare.mil/PatientResources/Claims/MedicalClaims",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:23:02.264Z"
+  },
+  {
+   "id": "web:patientresources-claims-pharmacyclaims",
+   "title": "Pharmacy Claims",
+   "url": "https://www.tricare.mil/PatientResources/Claims/PharmacyClaims",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:23:03.223Z"
+  },
+  {
+   "id": "web:patientresources-claims-dental",
+   "title": "Dental Claims",
+   "url": "https://www.tricare.mil/PatientResources/Claims/Dental",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:23:04.145Z"
+  },
+  {
+   "id": "web:patientresources-claims-thirdpartyliability",
+   "title": "Third-Party Liability",
+   "url": "https://www.tricare.mil/PatientResources/Claims/ThirdPartyLiability",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:23:05.571Z"
+  },
+  {
+   "id": "web:patientresources-forms-claimforms",
+   "title": "Claims",
+   "url": "https://www.tricare.mil/PatientResources/Forms/ClaimForms",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:23:09.769Z"
+  },
+  {
+   "id": "web:patientresources-claims-appeals",
+   "title": "Appeals",
+   "url": "https://www.tricare.mil/PatientResources/Claims/Appeals",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:24:48.459Z"
+  },
+  {
+   "id": "web:gettingcare-types-of-care",
+   "title": "Types of Care",
+   "url": "https://www.tricare.mil/GettingCare/Types-of-Care",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:23:17.234Z"
+  },
+  {
+   "id": "web:gettingcare-referralspreauth",
+   "title": "Referrals and Pre-Authorizations",
+   "url": "https://www.tricare.mil/GettingCare/ReferralsPreAuth",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:23:18.235Z"
+  },
+  {
+   "id": "web:gettingcare-appointments-emergency",
+   "title": "Emergency Care",
+   "url": "https://www.tricare.mil/GettingCare/Appointments/Emergency",
+   "kind": "page",
+   "fetchedAt": "2026-12-09T19:23:19.341Z"
+  },
+  {
+   "id": "pdf:2027-costs-fees",
+   "title": "TRICARE Costs and Fees Sheet 2027",
+   "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/FactSheets/2027_Costs_Fees.pdf",
+   "kind": "pdf",
+   "pubDate": "November 2026",
+   "fetchedAt": "2026-12-09T19:39:57+00:00"
+  },
+  {
+   "id": "pdf:addp-hb",
+   "title": "Active Duty Dental Program Handbook",
+   "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/Handbooks/ADDP_HB.pdf",
+   "kind": "pdf",
+   "pubDate": "September 2026",
+   "fetchedAt": "2026-12-09T19:39:57+00:00"
+  },
+  {
+   "id": "pdf:enrolling-fs",
+   "title": "Enrolling in TRICARE Fact Sheet",
+   "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/FactSheets/Enrolling_FS.pdf",
+   "kind": "pdf",
+   "pubDate": "September 2026",
+   "fetchedAt": "2026-12-09T19:39:57+00:00"
+  },
+  {
+   "id": "pdf:ngr-hb",
+   "title": "TRICARE Choices for National Guard and Reserve Handbook",
+   "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/Handbooks/NGR_HB.pdf",
+   "kind": "pdf",
+   "pubDate": "January 2026",
+   "fetchedAt": "2026-12-09T19:39:57+00:00"
+  },
+  {
+   "id": "pdf:pharmacy-hb",
+   "title": "TRICARE Pharmacy Program Handbook",
+   "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/Handbooks/Pharmacy_HB.pdf",
+   "kind": "pdf",
+   "pubDate": "September 2026",
+   "fetchedAt": "2026-12-09T19:39:57+00:00"
+  },
+  {
+   "id": "pdf:qles-fs",
+   "title": "TRICARE Qualifying Life Events Fact Sheet (November 2025)",
+   "url": "https://www.tricare.mil/-/media/Files/TRICARE/Publications/FactSheets/QLEs_FS.pdf",
+   "kind": "pdf",
+   "pubDate": "November 2025",
+   "fetchedAt": "2026-12-09T19:39:57+00:00"
+  }
+ ]
+}

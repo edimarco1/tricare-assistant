@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TRICARE Assistant settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <header><h1>TRICARE Assistant <span class="pill">Prototype</span></h1></header>
+  <main>
+    <form id="form">
+      <fieldset class="field">
+        <legend>Model provider</legend>
+        <label class="radio"><input type="radio" name="provider" value="openrouter"> OpenRouter (one key, many models)</label>
+        <label class="radio"><input type="radio" name="provider" value="bedrock"> Amazon Bedrock (Converse API, Bedrock API key)</label>
+      </fieldset>
+      <div id="orFields">
+        <div class="field">
+          <label for="apiKey">OpenRouter API key</label>
+          <input id="apiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-or-v1-...">
+          <p class="help">Your key stays in this browser's local extension storage. It is sent only to openrouter.ai when you ask a question.</p>
+        </div>
+        <div class="field">
+          <label for="model">Answer model</label>
+          <select id="model"></select>
+        </div>
+      </div>
+      <div id="brFields" hidden>
+        <div class="field">
+          <label for="bedrockApiKey">Amazon Bedrock API key</label>
+          <input id="bedrockApiKey" type="password" autocomplete="off" spellcheck="false" placeholder="Bedrock console &rarr; API keys">
+          <p class="help">Create one in the Amazon Bedrock console under API keys (a short-term key is best for demos). It stays in local extension storage and is sent only to bedrock-runtime in the Region below.</p>
+        </div>
+        <div class="field">
+          <label for="bedrockRegion">Region</label>
+          <select id="bedrockRegion"></select>
+        </div>
+        <div class="field">
+          <label for="bedrockModel">Model or inference profile ID</label>
+          <input id="bedrockModel" type="text" list="bedrockModels" spellcheck="false">
+          <datalist id="bedrockModels"></datalist>
+          <p class="help">Any Converse-capable model your account has access to. Cost shown in the trace is an estimate (Converse returns tokens, not prices).</p>
+        </div>
+      </div>
+      <fieldset class="field">
+        <legend>Relevance filter</legend>
+        <label class="radio"><input type="radio" name="filterMode" value="llm"> Model judges relevance (more accurate, one extra model call per round)</label>
+        <label class="radio"><input type="radio" name="filterMode" value="score"> Trust search ranking (faster, cheaper)</label>
+      </fieldset>
+      <div class="field">
+        <label for="maxRounds">Search rounds: <output id="maxRoundsOut" for="maxRounds">2</output></label>
+        <input id="maxRounds" type="range" min="1" max="3" step="1" value="2">
+        <p class="help">More rounds let the assistant run follow-up searches when the first results miss part of the question.</p>
+      </div>
+      <div class="actions">
+        <button type="submit" class="btn">Save settings</button>
+        <button type="button" id="clearCache" class="btn secondary">Clear answer cache</button>
+        <span id="status" role="status" aria-live="polite"></span>
+      </div>
+    </form>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

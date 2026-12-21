@@ -1,0 +1,23 @@
+{
+  "name": "tricare-assistant",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Prototype: grounded RAG chatbot for tricare.mil, delivered as a Firefox extension that injects a production-shaped Web Component.",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.65.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "web-ext": "^10.9.0"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "cheerio": "^1.2.0",
+    "minisearch": "^7.2.0"
+  }
+}

@@ -1,0 +1,64 @@
+TRICARE Prime enrollment fees for retirees depend on your group.12 For Group A retirees (sponsor enlistment before Jan. 1, 2018), the fee is $396 for an individual and $792.96 for a family.1 For Group B retirees (enlistment on or after Jan. 1, 2018), the fee is $480 for an individual and $960 for a family.2 Enrollment fees are waived for the first 12 months, and you pay them after the first year.11
+
+Which group are you in: Group A or Group B?
+
+What the source says
+
+“Your enrollment fees are waived for the frst 12 months, regardless of when you enroll.”
+
+Verified quote
+[1] TRICARE Costs and Fees Sheet 2027, p.4
+
+“Afer the frst year, you’ll pay enrollment fees.”
+
+Verified quote
+[1] TRICARE Costs and Fees Sheet 2027, p.4
+
+“Costs for Retirees and Their Family Members in Group A | Cost Type: Enrollment fee (annual) | TRICARE Prime: Individual: $396 Family: $792.96 | TRICARE Select: Individual: $193.92 Family: $388.92”
+
+Verified quote
+[1] TRICARE Costs and Fees Sheet 2027, p.4
+
+“Costs for Retirees and Their Family Members in Group B | Cost Type: Enrollment fee (annual) | TRICARE Prime: Individual: $480 Family: $960 | TRICARE Select: Individual: $616.92 Family: $1,233.96”
+
+Verified quote
+[2] TRICARE Costs and Fees Sheet 2027, p.5
+Sources
+1
+TRICARE Costs and Fees Sheet 2027 · PDF p.4
+Costs for Retirees and Their Family Members in Group A
+2
+TRICARE Costs and Fees Sheet 2027 · PDF p.5
+Costs for Retirees and Their Family Members in Group B
+Related questions
+Would you like the fee for an individual or a family member?
+Do you need the fee for a specific year?
+How I found this
+4 searches · 3 model calls
+Planning searches · Breaking the question into searches
+Model call (plan) · lfm-2.5-24b-a2b · 2,246 tokens
+4.2 s
+Searching · Round 1: 4 searches
+GET /api/search?q=TRICARE+Prime+retiree+enrollment+fee
+8 results · top: TRICARE Costs and Fees Sheet 2027
+293 ms
+GET /api/search?q=retiree+enrollment+fee+amount
+8 results · top: TRICARE Costs and Fees Sheet 2027
+317 ms
+GET /api/search?q=cost-share+for+TRICARE+Prime+retiree
+8 results · top: TRICARE Costs and Fees Sheet 2027
+211 ms
+GET /api/search?q=TRICARE+Prime+retiree+cost+share
+8 results · top: TRICARE Costs and Fees Sheet 2027
+314 ms
+GET /api/chunks?ids=... (4 related sections)
+Checking relevance · Checking 12 results for relevance
+Model call (judge) · lfm-2.5-24b-a2b · 3,455 tokens
+3.3 s
+2 relevant; coverage looks complete
+Writing answer · Writing answer from 2 sources
+Packing context · Context: 2 sources, ~972 tokens (budget 3500)
+Model call (answer) · lfm-2.5-24b-a2b · 5,414 tokens
+7.0 s
+
+4 searches · 3 model calls · $0.0053 · 15.0s

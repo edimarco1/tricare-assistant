@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.log
+data/raw/
+eval/runs/*.tmp.json
+apps/extension/build/
+apps/extension/web-ext-artifacts/
+.npmrc

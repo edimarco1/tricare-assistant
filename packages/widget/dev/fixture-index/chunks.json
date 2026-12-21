@@ -1,0 +1,23 @@
+[
+ {"id":"web:costs-prime#s2","docId":"web:costs-prime","kind":"page","title":"TRICARE Prime Costs (fixture)","url":"https://www.tricare.mil/Costs/HealthPlanCosts/PrimeOptions","headingPath":["TRICARE Prime Options","Enrollment Fees"],"tags":["plan:prime","bene:retiree","topic:costs"],
+  "sentences":[
+   {"id":"web:costs-prime#s2.0","text":"FIXTURE DATA - not real TRICARE figures. Retired service members and their families pay an annual enrollment fee for TRICARE Prime."},
+   {"id":"web:costs-prime#s2.1","text":"Group A retiree enrollment fee: Individual $100.00 per year | Family $200.00 per year","kind":"table-row"},
+   {"id":"web:costs-prime#s2.2","text":"Group B retiree enrollment fee: Individual $200.00 per year | Family $400.00 per year","kind":"table-row"},
+   {"id":"web:costs-prime#s2.3","text":"Active duty family members pay no enrollment fee for TRICARE Prime."}],
+  "neighbors":["pdf:costs-fees#s4"]},
+ {"id":"pdf:costs-fees#s4","docId":"pdf:costs-fees","kind":"pdf","title":"TRICARE Costs and Fees Sheet (fixture)","url":"https://www.tricare.mil/-/media/Files/TRICARE/Publications/Misc/Costs_Sheet.pdf","headingPath":["TRICARE Prime","Annual Enrollment Fees"],"page":3,"pubDate":"Jan 2027","tags":["plan:prime","bene:retiree","topic:costs","src:pdf"],
+  "sentences":[
+   {"id":"pdf:costs-fees#s4.0","text":"FIXTURE DATA. Enrollment fees are paid on a fiscal-year basis (Oct. 1 - Sept. 30)."},
+   {"id":"pdf:costs-fees#s4.1","text":"You can pay enrollment fees annually, quarterly or monthly."},
+   {"id":"pdf:costs-fees#s4.2","text":"Medically retired service members and survivors of service members who died on active duty pay the Group A rate."}]},
+ {"id":"web:pharmacy#s1","docId":"web:pharmacy","kind":"page","title":"Pharmacy Costs (fixture)","url":"https://www.tricare.mil/CoveredServices/Pharmacy/Costs","headingPath":["Pharmacy Costs","Copayments"],"tags":["topic:pharmacy","topic:costs"],
+  "sentences":[
+   {"id":"web:pharmacy#s1.0","text":"FIXTURE DATA. Military pharmacies: $0 for up to a 90-day supply of covered drugs."},
+   {"id":"web:pharmacy#s1.1","text":"Home delivery generic formulary: $14 for up to a 90-day supply.","kind":"li"},
+   {"id":"web:pharmacy#s1.2","text":"Retail network pharmacy generic formulary: $16 for up to a 30-day supply.","kind":"li"}]},
+ {"id":"web:plans-select#s0","docId":"web:plans-select","kind":"page","title":"TRICARE Select (fixture)","url":"https://www.tricare.mil/Plans/HealthPlans/TS","headingPath":["TRICARE Select","Overview"],"tags":["plan:select"],
+  "sentences":[
+   {"id":"web:plans-select#s0.0","text":"FIXTURE DATA. TRICARE Select is a self-managed, preferred provider network plan."},
+   {"id":"web:plans-select#s0.1","text":"You don't need referrals for most care, but some services need prior authorization."}]}
+]
